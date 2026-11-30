@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-11-30T14:47:00Z",
+      "ticker": "MU",
+      "move_pct": 6.15,
+      "price": 686.73,
+      "session": "regular",
+      "trigger": "Big move; memory/AI rally (KB says AI memory demand underestimated)",
+      "headline": "SanDisk Rallies 5% as KB Says AI Memory Demand Is Still Underestimated",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-rallies-5-kb-says-141836102.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-11-30T14:47:00Z",
+      "ticker": "AVGO",
+      "move_pct": 4.56,
+      "price": 326.59,
+      "session": "regular",
+      "trigger": "Big move; AI-trade strength, Anthropic gains",
+      "headline": "Anthropic Climbs 4% as GF Securities Sees Run Rate Nearing $90 Billion; SK Hynix Rallies 6%, Broadcom Gains 2%",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-climbs-4-gf-securities-142156142.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-11-27T20:50:00Z",
       "ticker": "SNDK",
       "move_pct": 15.68,
@@ -5476,28 +5498,6 @@
       "trigger": "Big move, no clear news (sector flow)",
       "headline": "no clear news",
       "url": "https://finance.yahoo.com/quote/DOCN/news/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-26T19:48:00Z",
-      "ticker": "CART",
-      "move_pct": 6.76,
-      "price": 60.26,
-      "session": "regular",
-      "trigger": "News reaction: report of sale talks with Uber/DoorDash",
-      "headline": "CART Stock Draws Wall Street's Attention After Report Of Potential Sale Discussions",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cart-stock-draws-wall-street-172538788.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-26T19:48:00Z",
-      "ticker": "P",
-      "move_pct": 7.27,
-      "price": 132.29,
-      "session": "regular",
-      "trigger": "Big move, no clear news (sector flow)",
-      "headline": "no clear news",
-      "url": "https://finance.yahoo.com/quote/P/news/",
       "action": "WATCH"
     }
   ]
