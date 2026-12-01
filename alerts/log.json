@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-01T19:46:00Z",
+      "ticker": "BAX",
+      "move_pct": -4.17,
+      "price": 25.54,
+      "session": "regular",
+      "trigger": "Big move",
+      "headline": "no clear news — possibly sector/market flow",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-01T19:46:00Z",
+      "ticker": "CSGP",
+      "move_pct": -4.39,
+      "price": 31.88,
+      "session": "regular",
+      "trigger": "Big move",
+      "headline": "no clear news — possibly sector/market flow",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-01T18:46:00Z",
       "ticker": "CAH",
       "move_pct": -5.33,
@@ -5472,28 +5494,6 @@
       "ticker": "SAN",
       "move_pct": -5.57,
       "price": 11.77,
-      "session": "regular",
-      "trigger": "Big move; no clear news found",
-      "headline": "No clear news — possibly sector/market flow",
-      "url": "https://finance.yahoo.com/markets/stocks/losers/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-28T16:49:00Z",
-      "ticker": "BKR",
-      "move_pct": -5.32,
-      "price": 55.86,
-      "session": "regular",
-      "trigger": "Big move; no clear news found",
-      "headline": "No clear news — possibly sector/market flow",
-      "url": "https://finance.yahoo.com/markets/stocks/losers/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-28T16:49:00Z",
-      "ticker": "HOOD",
-      "move_pct": -4.19,
-      "price": 90.6,
       "session": "regular",
       "trigger": "Big move; no clear news found",
       "headline": "No clear news — possibly sector/market flow",
