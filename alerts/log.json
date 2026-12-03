@@ -1,6 +1,72 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-03T17:48:00Z",
+      "ticker": "NTSK",
+      "move_pct": 28.4,
+      "price": 36.36,
+      "session": "regular",
+      "trigger": "Big move + news: fiscal Q3 beat, raised guidance",
+      "headline": "Netskope Stock Surges 29% as It Turns AI Security Risks Into Growth",
+      "url": "https://finance.yahoo.com/quote/NTSK/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-03T17:48:00Z",
+      "ticker": "FFIV",
+      "move_pct": 18.4,
+      "price": 392.77,
+      "session": "regular",
+      "trigger": "Big move + news: strong FQ4, AI bookings (grew +4 pts since last alert)",
+      "headline": "F5 Sees AI and Software Renewals Driving Growth After $100 Million in AI Bookings",
+      "url": "https://finance.yahoo.com/technology/ai/articles/f5-sees-ai-software-renewals-101206797.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-03T17:48:00Z",
+      "ticker": "BIIB",
+      "move_pct": 15.54,
+      "price": 300.01,
+      "session": "regular",
+      "trigger": "News reaction: litifilimab cutaneous lupus win",
+      "headline": "Biogen Soars 15% on Skin Lupus Win Despite Systemic Misses",
+      "url": "https://finance.yahoo.com/healthcare/articles/biogen-soars-15-skin-lupus-151847176.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-03T17:48:00Z",
+      "ticker": "RBRK",
+      "move_pct": 15.74,
+      "price": 118.07,
+      "session": "regular",
+      "trigger": "Big move: cybersecurity sector flow, no clear news",
+      "headline": "Rubrik quote page",
+      "url": "https://finance.yahoo.com/quote/RBRK/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-03T17:48:00Z",
+      "ticker": "FTNT",
+      "move_pct": 14.33,
+      "price": 169.03,
+      "session": "regular",
+      "trigger": "Big move: cybersecurity sector surge",
+      "headline": "Why Is Fortinet Stock Surging Today?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-fortinet-stock-surging-today-115744737.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-03T17:48:00Z",
+      "ticker": "CRCL",
+      "move_pct": -8.11,
+      "price": 46.31,
+      "session": "regular",
+      "trigger": "Big move: crypto sell-off",
+      "headline": "Why Is Circle Internet Stock Sliding Today?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-circle-internet-stock-sliding-115504255.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-03T16:48:00Z",
       "ticker": "SNDK",
       "move_pct": 12.16,
@@ -5432,72 +5498,6 @@
       "trigger": "News reaction; raised 2026 outlook",
       "headline": "T-Mobile Raises 2026 Outlook as Service Growth Boosts Free Cash Flow",
       "url": "https://finance.yahoo.com/markets/stocks/articles/t-mobile-raises-2026-outlook-160500709.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T16:50:00Z",
-      "ticker": "NVDA",
-      "move_pct": -4.12,
-      "price": 204.85,
-      "session": "regular",
-      "trigger": "Big move; AI/tech rout on Amazon/Intel capex worries",
-      "headline": "Nasdaq hits near three-month low as Amazon, Intel deepen AI capex concerns",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-sink-amazon-intel-114737736.html",
-      "action": "In report: Bullish"
-    },
-    {
-      "ts": "2026-10-30T16:50:00Z",
-      "ticker": "SNDK",
-      "move_pct": -12.19,
-      "price": 1167.91,
-      "session": "regular",
-      "trigger": "Q1 beat but NAND pricing-peak worries",
-      "headline": "SanDisk stock tumbles as Kioxia warns on NAND price surge",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-tumbles-kioxia-warns-161834544.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T16:50:00Z",
-      "ticker": "DDOG",
-      "move_pct": -13.94,
-      "price": 228.77,
-      "session": "regular",
-      "trigger": "Big move; no clear news, cyber/software selloff",
-      "headline": "Datadog Sinks 12%, CrowdStrike Falls 4%",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-sinks-12-crowdstrike-falls-161738027.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T16:50:00Z",
-      "ticker": "COHR",
-      "move_pct": -12.94,
-      "price": 206.52,
-      "session": "regular",
-      "trigger": "Big move; B. Riley PT cut, AI-hardware selloff",
-      "headline": "Marvell Sinks 13%, Lumentum Jumps 6% on Reported Acquisition Talks; Coherent Holds Flat",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-sinks-13-lumentum-jumps-131135000.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T16:50:00Z",
-      "ticker": "GPN",
-      "move_pct": 8.92,
-      "price": 93.37,
-      "session": "regular",
-      "trigger": "Big move; no clear news",
-      "headline": "Global Payments (GPN) Reports Next Week: Wall Street Expects Earnings Growth",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/global-payments-gpn-reports-next-130016811.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T15:50:00Z",
-      "ticker": "RBLX",
-      "move_pct": -19.47,
-      "price": 42.25,
-      "session": "regular",
-      "trigger": "Q3 beat but DAU -9% YoY to 138M",
-      "headline": "Reddit, Pinterest, and Roblox stocks tank after Q3 earnings",
-      "url": "https://finance.yahoo.com/markets/article/reddit-pinterest-and-roblox-stocks-tank-after-q3-earnings-134009780.html",
       "action": "WATCH"
     }
   ]
