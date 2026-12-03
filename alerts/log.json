@@ -1,6 +1,50 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-03T20:47:00Z",
+      "ticker": "IBM",
+      "move_pct": 9.1,
+      "price": 275.64,
+      "session": "regular",
+      "trigger": "Big move; encryption/quantum scare",
+      "headline": "IBM Jumps 7% on Encryption Jitters",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-jumps-7-encryption-jitters-155449151.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-03T20:47:00Z",
+      "ticker": "NBIS",
+      "move_pct": 12.47,
+      "price": 115.08,
+      "session": "regular",
+      "trigger": "Big move + news: analyst commentary, Snowflake expansion",
+      "headline": "Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They've 'Struck Gold'",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-surges-10-coreweave-gains-165706956.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-03T20:47:00Z",
+      "ticker": "CSCO",
+      "move_pct": 7.97,
+      "price": 109.52,
+      "session": "regular",
+      "trigger": "Big move + news: encryption upgrade rush",
+      "headline": "Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades",
+      "url": "https://finance.yahoo.com/m/81456489-61b7-3ae6-ac05-bc3288a04514/bitcoin-dives-cybersecurity.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-03T20:47:00Z",
+      "ticker": "ENTG",
+      "move_pct": 10.29,
+      "price": 169.48,
+      "session": "regular",
+      "trigger": "Big move; no clear news, possibly sector flow",
+      "headline": "no clear news — possibly sector/market flow",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-03T19:48:00Z",
       "ticker": "SAIL",
       "move_pct": 18.38,
@@ -5454,50 +5498,6 @@
       "trigger": "Big move; no clear news - fintech/rate flow",
       "headline": "No clear news",
       "url": "https://finance.yahoo.com/quote/SOFI/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T18:50:00Z",
-      "ticker": "NU",
-      "move_pct": -4.65,
-      "price": 11.49,
-      "session": "regular",
-      "trigger": "Big move; no clear news - risk-off fintech flow",
-      "headline": "No clear news",
-      "url": "https://finance.yahoo.com/quote/NU/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T17:48:00Z",
-      "ticker": "ALAB",
-      "move_pct": -13.0,
-      "price": 252.68,
-      "session": "regular",
-      "trigger": "Big move; no clear news - sector/AI semis flow",
-      "headline": "Astera Labs: Q3 earnings Nov 3 preview",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/buy-sell-hold-alab-stock-162300895.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T17:48:00Z",
-      "ticker": "DELL",
-      "move_pct": -12.28,
-      "price": 417.13,
-      "session": "regular",
-      "trigger": "Big move; Intel PC-weakness warning",
-      "headline": "Dell sinks 11% on Intel warning",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dell-sinks-11-intel-warning-170231441.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T17:48:00Z",
-      "ticker": "AZN",
-      "move_pct": 7.38,
-      "price": 187.27,
-      "session": "regular",
-      "trigger": "News reaction; Q3 beat and savings plan",
-      "headline": "Drugs giant AstraZeneca reveals higher profits, savings plan",
-      "url": "https://finance.yahoo.com/healthcare/articles/drugs-giant-astrazeneca-reveals-higher-145536551.html",
       "action": "WATCH"
     }
   ]
