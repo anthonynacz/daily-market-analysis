@@ -1,6 +1,17 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-03T19:48:00Z",
+      "ticker": "SAIL",
+      "move_pct": 18.38,
+      "price": 27.63,
+      "session": "regular",
+      "trigger": "Big move; no clear news, likely cybersecurity sector flow",
+      "headline": "no clear news — possibly sector/market flow",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-03T17:48:00Z",
       "ticker": "NTSK",
       "move_pct": 28.4,
@@ -5487,17 +5498,6 @@
       "trigger": "News reaction; Q3 beat and savings plan",
       "headline": "Drugs giant AstraZeneca reveals higher profits, savings plan",
       "url": "https://finance.yahoo.com/healthcare/articles/drugs-giant-astrazeneca-reveals-higher-145536551.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T17:48:00Z",
-      "ticker": "TMUS",
-      "move_pct": 7.01,
-      "price": 157.61,
-      "session": "regular",
-      "trigger": "News reaction; raised 2026 outlook",
-      "headline": "T-Mobile Raises 2026 Outlook as Service Growth Boosts Free Cash Flow",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/t-mobile-raises-2026-outlook-160500709.html",
       "action": "WATCH"
     }
   ]
