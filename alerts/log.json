@@ -1,6 +1,72 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-03T15:48:00Z",
+      "ticker": "NVDA",
+      "move_pct": -2.21,
+      "price": 148.36,
+      "session": "regular",
+      "trigger": "News reaction: Huang Senate Banking export-control hearing",
+      "headline": "Watch live: Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
+      "url": "https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03",
+      "action": "In report: WATCH (no lean)"
+    },
+    {
+      "ts": "2026-12-03T15:48:00Z",
+      "ticker": "LSCC",
+      "move_pct": 25.58,
+      "price": 153.11,
+      "session": "regular",
+      "trigger": "Big move (grew from +17%): no clear news, possibly post-quantum theme",
+      "headline": "No clear news today",
+      "url": "https://finance.yahoo.com/quote/LSCC/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-03T15:48:00Z",
+      "ticker": "IONQ",
+      "move_pct": 18.51,
+      "price": 34.12,
+      "session": "regular",
+      "trigger": "Big move: quantum rally on CISA/NSA crypto advisory",
+      "headline": "Quantum, security stocks rally as crypto shares sink on encryption warning",
+      "url": "https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-03T15:48:00Z",
+      "ticker": "ZS",
+      "move_pct": 14.8,
+      "price": 304.16,
+      "session": "regular",
+      "trigger": "Big move: cyber rally on CISA/NSA advisory",
+      "headline": "Quantum, security stocks rally as crypto shares sink on encryption warning",
+      "url": "https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-03T15:48:00Z",
+      "ticker": "CRWD",
+      "move_pct": 14.22,
+      "price": 273.27,
+      "session": "regular",
+      "trigger": "Big move: cyber rally on CISA/NSA advisory",
+      "headline": "Quantum, security stocks rally as crypto shares sink on encryption warning",
+      "url": "https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-03T15:48:00Z",
+      "ticker": "NET",
+      "move_pct": 14.07,
+      "price": 376.41,
+      "session": "regular",
+      "trigger": "Big move: cyber rally on CISA/NSA advisory",
+      "headline": "Quantum, security stocks rally as crypto shares sink on encryption warning",
+      "url": "https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-03T14:48:00Z",
       "ticker": "LSCC",
       "move_pct": 17.22,
@@ -5433,72 +5499,6 @@
       "headline": "Why Is Coinbase Stock Falling Today?",
       "url": "https://finance.yahoo.com/markets/crypto/articles/why-coinbase-stock-falling-4-104024090.html",
       "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T14:48:00Z",
-      "ticker": "AMD",
-      "move_pct": -8.8,
-      "price": 516.5,
-      "session": "regular",
-      "trigger": "Big move: sector contagion from Intel's weak outlook",
-      "headline": "Intel Sinks 29% as Weak Outlook Shows It's \"Still PC Dependent\"",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-sinks-29-weak-outlook-133944045.html",
-      "action": "In report: Bullish"
-    },
-    {
-      "ts": "2026-10-30T13:49:19Z",
-      "ticker": "INTC",
-      "move_pct": -29.09,
-      "price": 65.29,
-      "session": "regular",
-      "trigger": "Weak Q4 guide despite Q3 beat; PC weakness",
-      "headline": "Intel Sinks 29% as Weak Outlook Shows It's \"Still PC Dependent\"",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-sinks-29-weak-outlook-133944045.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T13:49:19Z",
-      "ticker": "RDDT",
-      "move_pct": -26.58,
-      "price": 95.35,
-      "session": "regular",
-      "trigger": "Weak Q4 guide, slowing US users, Google referral decline",
-      "headline": "Reddit, Pinterest, and Roblox stocks tank after Q3 earnings",
-      "url": "https://finance.yahoo.com/markets/article/reddit-pinterest-and-roblox-stocks-tank-after-q3-earnings-134009780.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-10-30T13:49:19Z",
-      "ticker": "CRWV",
-      "move_pct": -8.86,
-      "price": 55.36,
-      "session": "regular",
-      "trigger": "Neocloud sell-off, capex/debt worries",
-      "headline": "Neocloud Stocks Have Sunk by More Than 30% This Month",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-sunk-more-30-164000043.html",
-      "action": "In report: AI chain event"
-    },
-    {
-      "ts": "2026-10-30T13:49:19Z",
-      "ticker": "MRVL",
-      "move_pct": -7.06,
-      "price": 202.92,
-      "session": "regular",
-      "trigger": "Reported advanced talks to buy Lumentum",
-      "headline": "Marvell in advanced talks to buy Nvidia-backed Lumentum",
-      "url": "https://finance.yahoo.com/news/marvell-advanced-talks-buy-nvidia-111202630.html",
-      "action": "In report: Avoid until deal terms known"
-    },
-    {
-      "ts": "2026-10-30T13:49:19Z",
-      "ticker": "MU",
-      "move_pct": -4.43,
-      "price": 892.9,
-      "session": "regular",
-      "trigger": "Memory sell-off after Sandisk drop",
-      "headline": "Sandisk sinks 9% despite earnings beat",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sinks-9-despite-earnings-131724006.html",
-      "action": "In report: HOLD/add on pullbacks"
     }
   ]
 }
