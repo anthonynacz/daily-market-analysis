@@ -1,6 +1,50 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-04T15:47:00Z",
+      "ticker": "NVDA",
+      "move_pct": -8.93,
+      "price": 137.13,
+      "session": "regular",
+      "trigger": "Big move; AI-trade selloff on OpenAI revenue worries",
+      "headline": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
+      "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-04T15:47:00Z",
+      "ticker": "DOCU",
+      "move_pct": 16.76,
+      "price": 89.58,
+      "session": "regular",
+      "trigger": "News reaction; Q3 beat-and-raise",
+      "headline": "DocuSign Soars 19% on Beat-and-Raise Quarter",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-soars-19-beat-raise-150446634.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-04T15:47:00Z",
+      "ticker": "MSTR",
+      "move_pct": -6.55,
+      "price": 66.31,
+      "session": "regular",
+      "trigger": "Big move; bitcoin tumbles on AI security fears",
+      "headline": "Bitcoin tumbles to $51,000 as AI security fears wipe $190 billion from crypto market",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tumbles-51-000-ai-143800942.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-04T15:47:00Z",
+      "ticker": "QQQ",
+      "move_pct": -2.42,
+      "price": 655.9,
+      "session": "regular",
+      "trigger": "News reaction; OpenAI revenue shortfall, payrolls day",
+      "headline": "OpenAI revenue worries rattle AI trade",
+      "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
+      "action": "In report: Bearish"
+    },
+    {
       "ts": "2026-12-04T14:47:00Z",
       "ticker": "S",
       "move_pct": 16.01,
@@ -5454,50 +5498,6 @@
       "trigger": "Big move; UBS upgrade to Buy",
       "headline": "UBS upgrades Rivian to Buy, PT $17",
       "url": "https://finance.yahoo.com/quote/RIVN/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-02T15:10:00Z",
-      "ticker": "MRVL",
-      "move_pct": -6.06,
-      "price": 184.49,
-      "session": "regular",
-      "trigger": "Big move; Lumentum deal dilution",
-      "headline": "Marvell Slides 3%, Lumentum Drops 6% on $115 Billion All-Stock Merger Deal",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-slides-3-lumentum-drops-135326041.html",
-      "action": "In report: watch"
-    },
-    {
-      "ts": "2026-11-02T15:10:00Z",
-      "ticker": "ORCL",
-      "move_pct": -5.47,
-      "price": 123.52,
-      "session": "regular",
-      "trigger": "Big move; $20B capital raise",
-      "headline": "Oracle Stock Falls on $20 Billion Raise",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-falls-20-billion-143630142.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-02T15:10:00Z",
-      "ticker": "AMZN",
-      "move_pct": 4.21,
-      "price": 250.47,
-      "session": "regular",
-      "trigger": "Big move; Phillip Securities upgrade (likely)",
-      "headline": "Amazon Stock Climbs After Phillip Securities Upgrade to Buy",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-climbs-phillip-securities-143515208.html",
-      "action": "In report: HOLD"
-    },
-    {
-      "ts": "2026-10-30T20:50:00Z",
-      "ticker": "FDXF",
-      "move_pct": 14.91,
-      "price": 126.04,
-      "session": "regular",
-      "trigger": "Big move; raised outlook",
-      "headline": "FedEx Freight Soars 14% on Raised Outlook as CEO Touts Strongest Renewal Pricing",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fedex-freight-soars-14-raised-145423748.html",
       "action": "WATCH"
     }
   ]
