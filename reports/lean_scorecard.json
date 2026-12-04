@@ -58,5 +58,25 @@
   "conf": 1,
   "movePct": 0.92,
   "result": "HIT"
+ },
+ {
+  "reportDate": "2026-12-01",
+  "eventDate": "2026-12-02",
+  "id": "c7",
+  "ticker": "FIVE",
+  "lean": "BULLISH",
+  "conf": 1,
+  "movePct": 3.24,
+  "result": "HIT"
+ },
+ {
+  "reportDate": "2026-12-02",
+  "eventDate": "2026-12-03",
+  "id": "c7",
+  "ticker": "DG",
+  "lean": "BULLISH",
+  "conf": 1,
+  "movePct": 0.53,
+  "result": "HIT"
  }
 ]
