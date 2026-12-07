@@ -1,6 +1,17 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-07T15:46:00Z",
+      "ticker": "SHOP",
+      "move_pct": 9.32,
+      "price": 154.88,
+      "session": "regular",
+      "trigger": "Big move: Meta Muse AI agent EU expansion fuels AI-commerce optimism",
+      "headline": "Shopify rises as Meta's Muse expansion fuels AI commerce optimism (Investing.com)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/shopify-rises-5-meta-muse-150334789.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-07T14:47:00Z",
       "ticker": "TSLA",
       "move_pct": -11.28,
@@ -5487,17 +5498,6 @@
       "trigger": "Big move; likely sympathy with LITE/MRVL deal",
       "headline": "No clear company news; optical peer selloff",
       "url": "https://finance.yahoo.com/quote/CIEN/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-02T18:05:00Z",
-      "ticker": "P",
-      "move_pct": -8.01,
-      "price": 116.81,
-      "session": "regular",
-      "trigger": "Big move; no clear news",
-      "headline": "No clear news; earnings approaching",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-preview-expect-everpures-report-122413005.html",
       "action": "WATCH"
     }
   ]
