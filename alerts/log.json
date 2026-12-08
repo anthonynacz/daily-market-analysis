@@ -1,6 +1,72 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-08T18:46:00Z",
+      "ticker": "SMMT",
+      "move_pct": -10.07,
+      "price": 25.62,
+      "session": "regular",
+      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "headline": "No same-day headline found",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-08T18:46:00Z",
+      "ticker": "RBRK",
+      "move_pct": 7.92,
+      "price": 119.22,
+      "session": "regular",
+      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "headline": "No same-day headline found",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-08T18:46:00Z",
+      "ticker": "HPE",
+      "move_pct": 7.07,
+      "price": 47.08,
+      "session": "regular",
+      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "headline": "No same-day headline found",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-08T18:46:00Z",
+      "ticker": "RBLX",
+      "move_pct": 6.87,
+      "price": 68.93,
+      "session": "regular",
+      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "headline": "No same-day headline found",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-08T18:46:00Z",
+      "ticker": "ZM",
+      "move_pct": 6.45,
+      "price": 94.71,
+      "session": "regular",
+      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "headline": "No same-day headline found",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-08T18:46:00Z",
+      "ticker": "CSCO",
+      "move_pct": 6.41,
+      "price": 117.73,
+      "session": "regular",
+      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "headline": "No same-day headline found",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-08T17:46:00Z",
       "ticker": "TSLA",
       "move_pct": -2.88,
@@ -5433,72 +5499,6 @@
       "headline": "Trimble cuts growth outlook as European freight market slows",
       "url": "https://finance.yahoo.com/technology/articles/trimble-cuts-growth-outlook-european-152849476.html",
       "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-04T17:47:00Z",
-      "ticker": "XYZ",
-      "move_pct": 15.39,
-      "price": 87.7,
-      "session": "regular",
-      "trigger": "Big move: Q3 beat, raised outlook",
-      "headline": "Block earnings lift outlook, shares as Cash App and Square drive growth",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/block-earnings-lift-outlook-shares-163400926.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-04T17:47:00Z",
-      "ticker": "SWK",
-      "move_pct": 15.72,
-      "price": 121.07,
-      "session": "regular",
-      "trigger": "Big move: Q3 beat, raised guidance, $1B buyback",
-      "headline": "SWK's Q3 Earnings Surge on Margin Expansion, 2026 Outlook Raised",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/swks-q3-earnings-surge-margin-164200154.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-04T16:47:00Z",
-      "ticker": "CRWV",
-      "move_pct": -9.36,
-      "price": 48.71,
-      "session": "regular",
-      "trigger": "Big move: neocloud/AI data-center selloff after Democratic midterm sweep; Citi PT cut",
-      "headline": "AI's Building Boom Meets A Blue Wave. 'Neocloud' Stocks Fall",
-      "url": "https://finance.yahoo.com/m/c7cfda24-812a-3e7d-a41e-138b0ad10480/ai-s-building-boom-meets-a.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-04T16:47:00Z",
-      "ticker": "GRAB",
-      "move_pct": 8.19,
-      "price": 3.375,
-      "session": "regular",
-      "trigger": "Big move: continued rally after Q3 beat and raised 2026 outlook",
-      "headline": "Grab Stock Jumps On Raised Outlook After Strong Quarter",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/grab-stock-jumps-raised-outlook-221819163.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-04T15:48:00Z",
-      "ticker": "GOOGL",
-      "move_pct": 4.3,
-      "price": 292.06,
-      "session": "regular",
-      "trigger": "Big move: post-midterm tech rally, no Alphabet-specific news",
-      "headline": "Apple, Microsoft hit all-time highs as Nasdaq surges 2% in post-election rally",
-      "url": "https://finance.yahoo.com/markets/article/apple-microsoft-hit-all-time-highs-as-nasdaq-surges-2-in-post-election-rally-alphacheck-152548814.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-04T14:50:00Z",
-      "ticker": "AMZN",
-      "move_pct": 7.18,
-      "price": 268.69,
-      "session": "regular",
-      "trigger": "Big move",
-      "headline": "No single headline; relative strength / Anthropic IPO anticipation",
-      "url": "https://finance.yahoo.com/quote/AMZN/",
-      "action": "In report: Bullish"
     }
   ]
 }
