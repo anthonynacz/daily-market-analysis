@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-08T17:46:00Z",
+      "ticker": "TSLA",
+      "move_pct": -2.88,
+      "price": 357.5,
+      "session": "regular",
+      "trigger": "News reaction; SpaceX merger talks ended",
+      "headline": "Tesla stock falls for third session: valuation concerns loom",
+      "url": "https://invezz.com/news/2026/12/08/tesla-stock-falls-for-third-session-valuation-concerns-loom-over-the-stock/",
+      "action": "In report: Bearish"
+    },
+    {
+      "ts": "2026-12-08T17:46:00Z",
+      "ticker": "META",
+      "move_pct": 2.14,
+      "price": 664.53,
+      "session": "regular",
+      "trigger": "News reaction; Stifel initiation, Citi Buy reiterated",
+      "headline": "Meta gained after Stifel initiated coverage",
+      "url": "https://stockanalysis.com/stocks/meta/",
+      "action": "In report: Bullish"
+    },
+    {
       "ts": "2026-12-08T16:46:00Z",
       "ticker": "AZO",
       "move_pct": -4.1,
@@ -5476,28 +5498,6 @@
       "trigger": "Big move",
       "headline": "No single headline; relative strength / Anthropic IPO anticipation",
       "url": "https://finance.yahoo.com/quote/AMZN/",
-      "action": "In report: Bullish"
-    },
-    {
-      "ts": "2026-11-04T14:50:00Z",
-      "ticker": "MSFT",
-      "move_pct": 5.68,
-      "price": 550.56,
-      "session": "regular",
-      "trigger": "Big move",
-      "headline": "No clear news - possibly sector/market flow",
-      "url": "https://finance.yahoo.com/quote/MSFT/",
-      "action": "In report: Bullish"
-    },
-    {
-      "ts": "2026-11-04T14:50:00Z",
-      "ticker": "AMD",
-      "move_pct": 5.43,
-      "price": 510.18,
-      "session": "regular",
-      "trigger": "Big move",
-      "headline": "Post-Q3 beat-and-raise reaction",
-      "url": "https://finance.yahoo.com/quote/AMD/",
       "action": "In report: Bullish"
     }
   ]
