@@ -78,5 +78,15 @@
   "conf": 1,
   "movePct": 0.53,
   "result": "HIT"
+ },
+ {
+  "reportDate": "2026-12-06",
+  "eventDate": "2026-12-07",
+  "id": "f6",
+  "ticker": "IBIT",
+  "lean": "BEARISH",
+  "conf": 1,
+  "movePct": -2.14,
+  "result": "HIT"
  }
 ]
