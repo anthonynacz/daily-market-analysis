@@ -1,6 +1,61 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-09T15:47:00Z",
+      "ticker": "MU",
+      "move_pct": 10.1,
+      "price": 732.35,
+      "session": "regular",
+      "trigger": "Big move; no clear news - possibly sector/market flow",
+      "headline": "No clear news found",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-09T15:47:00Z",
+      "ticker": "COIN",
+      "move_pct": 10.08,
+      "price": 108.62,
+      "session": "regular",
+      "trigger": "Big move; no clear news - possibly sector/market flow",
+      "headline": "No clear news found",
+      "url": "https://finance.yahoo.com/quote/COIN/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-09T15:47:00Z",
+      "ticker": "SMCI",
+      "move_pct": 6.96,
+      "price": 23.9,
+      "session": "regular",
+      "trigger": "Big move; no clear news - possibly sector/market flow",
+      "headline": "No clear news found",
+      "url": "https://finance.yahoo.com/quote/SMCI/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-09T15:47:00Z",
+      "ticker": "HOOD",
+      "move_pct": 4.52,
+      "price": 72.51,
+      "session": "regular",
+      "trigger": "Big move; no clear news - possibly sector/market flow",
+      "headline": "No clear news found",
+      "url": "https://finance.yahoo.com/quote/HOOD/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-09T15:47:00Z",
+      "ticker": "SHOP",
+      "move_pct": 4.17,
+      "price": 157.14,
+      "session": "regular",
+      "trigger": "Big move; no clear news - possibly sector/market flow",
+      "headline": "No clear news found",
+      "url": "https://finance.yahoo.com/quote/SHOP/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-09T14:50:00Z",
       "ticker": "CHWY",
       "move_pct": 24.95,
@@ -5444,61 +5499,6 @@
       "headline": "Why Chip Stocks Intel, Nvidia, and AMD Are Sinking Today, Nov. 5",
       "url": "https://www.tipranks.com/news/why-chip-stocks-intel-nvidia-and-amd-are-sinking-today-nov-5",
       "action": "In report: Bullish"
-    },
-    {
-      "ts": "2026-11-05T14:46:00Z",
-      "ticker": "AMD",
-      "move_pct": -11.06,
-      "price": 434.74,
-      "session": "regular",
-      "trigger": "Big move; chip-sector selloff",
-      "headline": "Why Chip Stocks Intel, Nvidia, and AMD Are Sinking Today, Nov. 5",
-      "url": "https://www.tipranks.com/news/why-chip-stocks-intel-nvidia-and-amd-are-sinking-today-nov-5",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-05T14:46:00Z",
-      "ticker": "INTC",
-      "move_pct": -6.49,
-      "price": 54.49,
-      "session": "regular",
-      "trigger": "Big move; chip-sector selloff",
-      "headline": "Why Chip Stocks Intel, Nvidia, and AMD Are Sinking Today, Nov. 5",
-      "url": "https://www.tipranks.com/news/why-chip-stocks-intel-nvidia-and-amd-are-sinking-today-nov-5",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-05T13:50:00Z",
-      "ticker": "APP",
-      "move_pct": 22.3,
-      "price": 332.21,
-      "session": "pre",
-      "trigger": "Record Q3 2026 results, big move",
-      "headline": "AppLovin Stock Rockets 23% After Hours as CEO Calls Last Quarter's Miss 'Our Own Foot Fault'",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-stock-rockets-23-hours-032318645.html",
-      "action": "In report: event - chasing the gap is a trade"
-    },
-    {
-      "ts": "2026-11-05T13:50:00Z",
-      "ticker": "QCOM",
-      "move_pct": -10.7,
-      "price": 154.73,
-      "session": "pre",
-      "trigger": "FQ4 beat but weak Q1 outlook, handset decline",
-      "headline": "Qualcomm tops Q4 estimates, but Q1 earnings outlook falls short",
-      "url": "https://finance.yahoo.com/technology/article/qualcomm-tops-q4-estimates-but-q1-earnings-outlook-falls-short-211716293.html",
-      "action": "In report: WAIT for post-gap base"
-    },
-    {
-      "ts": "2026-11-04T20:49:00Z",
-      "ticker": "CNC",
-      "move_pct": 13.11,
-      "price": 76.33,
-      "session": "regular",
-      "trigger": "Big move",
-      "headline": "Policy relief sparks surge in health insurance and hospital stocks",
-      "url": "https://finance.yahoo.com/healthcare/articles/policy-relief-sparks-surge-health-141449816.html",
-      "action": "WATCH"
     }
   ]
 }
