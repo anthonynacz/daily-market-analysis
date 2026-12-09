@@ -88,5 +88,15 @@
   "conf": 1,
   "movePct": -2.14,
   "result": "HIT"
+ },
+ {
+  "reportDate": "2026-12-07",
+  "eventDate": "2026-12-08",
+  "id": "c4",
+  "ticker": "AZO",
+  "lean": "BEARISH",
+  "conf": 2,
+  "movePct": -6.74,
+  "result": "HIT"
  }
 ]
