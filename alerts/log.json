@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-09T20:46:00Z",
+      "ticker": "SNPS",
+      "move_pct": 8.31,
+      "price": 454.68,
+      "session": "regular",
+      "trigger": "News reaction + big move: FQ4 results, record $14B backlog, strong 2027 outlook",
+      "headline": "Synopsys shares rise 7% as record backlog and strong 2027 outlook boost sentiment",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-shares-rise-7-record-141100037.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-09T20:46:00Z",
+      "ticker": "RIVN",
+      "move_pct": -8.4,
+      "price": 10.85,
+      "session": "regular",
+      "trigger": "Big move: sell-off despite D2 robotaxi / Point-to-Point unveiling",
+      "headline": "Rivian Just Lost Nearly $800 Million in Market Value in a Day Despite Unveiling a Robotaxi Built for Uber",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-just-lost-nearly-800-195532816.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-09T17:46:00Z",
       "ticker": "ADBE",
       "move_pct": -4.62,
@@ -5476,28 +5498,6 @@
       "trigger": "Big move; memory pricing / AI policy risk",
       "headline": "Yahoo: memory selloff, phone chipmaker cites memory dynamics",
       "url": "https://finance.yahoo.com/quote/MU/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-05T15:47:00Z",
-      "ticker": "SNDK",
-      "move_pct": -18.14,
-      "price": 849.21,
-      "session": "regular",
-      "trigger": "Big move; memory selloff",
-      "headline": "Sandisk down with memory names",
-      "url": "https://finance.yahoo.com/markets/stocks/losers/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-05T15:47:00Z",
-      "ticker": "APP",
-      "move_pct": 30.04,
-      "price": 353.35,
-      "session": "regular",
-      "trigger": "News reaction + big move (extended from +22.3%)",
-      "headline": "AppLovin stock soars after Q3 earnings, outlook beat",
-      "url": "https://finance.yahoo.com/quote/APP/",
       "action": "WATCH"
     }
   ]
