@@ -98,5 +98,25 @@
   "conf": 2,
   "movePct": -6.74,
   "result": "HIT"
+ },
+ {
+  "reportDate": "2026-12-06",
+  "eventDate": "2026-12-07",
+  "id": "c4",
+  "ticker": "TOL",
+  "lean": "BEARISH",
+  "conf": 1,
+  "movePct": -5.48,
+  "result": "HIT"
+ },
+ {
+  "reportDate": "2026-12-07",
+  "eventDate": "2026-12-08",
+  "id": "t8",
+  "ticker": "SNPS",
+  "lean": "BEARISH",
+  "conf": 2,
+  "movePct": 8.94,
+  "result": "MISS"
  }
 ]
