@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-10T15:46:00Z",
+      "ticker": "AVGO",
+      "move_pct": 4.62,
+      "price": 331.0,
+      "session": "regular",
+      "trigger": "Big move + news reaction: FQ4 beat, FY27 AI semi outlook raised to $125B; pared gains on BofA PT cut",
+      "headline": "Broadcom stock pares gains as BofA cuts price target on 2028 AI spending concerns",
+      "url": "https://finance.yahoo.com/technology/article/broadcom-stock-pares-gains-as-bofa-cuts-price-target-on-2028-ai-spending-concerns-154018948.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-10T15:46:00Z",
+      "ticker": "MSTR",
+      "move_pct": -6.14,
+      "price": 65.79,
+      "session": "regular",
+      "trigger": "Big move: no clear news, likely bitcoin flow / debt concerns",
+      "headline": "Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-faces-5-9b-debt-121558269.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-10T14:50:00Z",
       "ticker": "CIEN",
       "move_pct": -5.9,
@@ -5476,28 +5498,6 @@
       "trigger": "News reaction; Q1 results, margin/cash-flow concerns",
       "headline": "SMCI Stock Falls After Q1 Results (Zacks)",
       "url": "https://finance.yahoo.com/markets/stocks/articles/smci-stock-falls-5-7-152200528.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-05T16:46:00Z",
-      "ticker": "SOFI",
-      "move_pct": -8.28,
-      "price": 15.94,
-      "session": "regular",
-      "trigger": "Big move; no clear news, possibly sector flow",
-      "headline": "none found",
-      "url": "https://finance.yahoo.com/quote/SOFI/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-05T16:46:00Z",
-      "ticker": "NOK",
-      "move_pct": -8.17,
-      "price": 7.59,
-      "session": "regular",
-      "trigger": "Big move; no clear news, possibly sector flow",
-      "headline": "Moody's lifts Nokia to Baa3 (2 days old)",
-      "url": "https://finance.yahoo.com/technology/ai/articles/moody-lifts-nokia-baa3-investment-160858780.html",
       "action": "WATCH"
     }
   ]
