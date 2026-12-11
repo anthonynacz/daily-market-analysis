@@ -1,6 +1,61 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-11T13:50:00Z",
+      "ticker": "USO",
+      "move_pct": -4.6,
+      "price": 130.03,
+      "session": "pre",
+      "trigger": "Big move; crude fell on House Iran resolution (report)",
+      "headline": "",
+      "url": "",
+      "action": "In report: Bearish"
+    },
+    {
+      "ts": "2026-12-11T13:50:00Z",
+      "ticker": "DELL",
+      "move_pct": -6.9,
+      "price": 307.21,
+      "session": "pre",
+      "trigger": "Big move; Nvidia AI server sales model change / AI selloff",
+      "headline": "Dell falls as Nvidia changes AI server sales model",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dell-falls-nvidia-changes-ai-132252952.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-11T13:50:00Z",
+      "ticker": "UAL",
+      "move_pct": 4.9,
+      "price": 107.15,
+      "session": "pre",
+      "trigger": "Big move; likely oil decline, no clear news",
+      "headline": "",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-11T13:50:00Z",
+      "ticker": "APP",
+      "move_pct": 4.6,
+      "price": 458.65,
+      "session": "pre",
+      "trigger": "Big move; no clear news - possibly sector/market flow",
+      "headline": "",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-11T13:50:00Z",
+      "ticker": "NET",
+      "move_pct": 4.5,
+      "price": 345.43,
+      "session": "pre",
+      "trigger": "Big move; no clear news - possibly sector/market flow",
+      "headline": "",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-10T19:48:00Z",
       "ticker": "TEM",
       "move_pct": -11.9,
@@ -5444,61 +5499,6 @@
       "headline": "24/7 Wall St: AMD Jumps 8%, Intel and NVIDIA Climb 5% as Chip Stocks Rebound",
       "url": "https://finance.yahoo.com/quote/INTC/",
       "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-06T14:47:00Z",
-      "ticker": "SMCI",
-      "move_pct": 7.7,
-      "price": 29.17,
-      "session": "regular",
-      "trigger": "Big move: rebound after post-earnings drop",
-      "headline": "Yahoo: Supermicro quote/headlines",
-      "url": "https://finance.yahoo.com/quote/SMCI/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-06T14:47:00Z",
-      "ticker": "NVDA",
-      "move_pct": 6.82,
-      "price": 193.99,
-      "session": "regular",
-      "trigger": "Big move: chip rebound",
-      "headline": "Yahoo Finance: Nvidia, AMD, Micron lead chip sector higher",
-      "url": "https://finance.yahoo.com/quote/NVDA/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-06T14:47:00Z",
-      "ticker": "TSLA",
-      "move_pct": 2.79,
-      "price": 353.27,
-      "session": "regular",
-      "trigger": "News reaction: Cybertruck production to end",
-      "headline": "CBS News: Musk says Tesla will end Cybertruck production next year",
-      "url": "https://finance.yahoo.com/quote/TSLA/",
-      "action": "In report: Bearish"
-    },
-    {
-      "ts": "2026-11-06T13:49:26Z",
-      "ticker": "NBIS",
-      "move_pct": 9.74,
-      "price": 132.1,
-      "session": "pre",
-      "trigger": "Big move: rebound after crash, no clear news",
-      "headline": "Yahoo: Oct jobs report beats; chips rebound after sell-off",
-      "url": "https://finance.yahoo.com/economy/article/the-us-added-165000-jobs-in-october-blowing-past-expectations-133521373.html",
-      "action": "In report: neocloud event"
-    },
-    {
-      "ts": "2026-11-06T13:49:26Z",
-      "ticker": "CRWV",
-      "move_pct": 9.16,
-      "price": 47.7,
-      "session": "pre",
-      "trigger": "Big move: rebound after crash",
-      "headline": "Yahoo: Oct jobs report beats; chips rebound after sell-off",
-      "url": "https://finance.yahoo.com/economy/article/the-us-added-165000-jobs-in-october-blowing-past-expectations-133521373.html",
-      "action": "In report: Q3 earnings Nov 10"
     }
   ]
 }
