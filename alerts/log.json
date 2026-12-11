@@ -1,6 +1,72 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-11T15:50:00Z",
+      "ticker": "AFRM",
+      "move_pct": 7.72,
+      "price": 66.4,
+      "session": "regular",
+      "trigger": "Big move; no clear news - possibly sector/market flow",
+      "headline": "",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-11T15:50:00Z",
+      "ticker": "SHOP",
+      "move_pct": 7.49,
+      "price": 157.16,
+      "session": "regular",
+      "trigger": "Big move; no clear news - possibly sector/market flow",
+      "headline": "",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-11T15:50:00Z",
+      "ticker": "SE",
+      "move_pct": 7.48,
+      "price": 74.68,
+      "session": "regular",
+      "trigger": "Big move; no clear news - possibly sector/market flow",
+      "headline": "",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-11T15:50:00Z",
+      "ticker": "COHR",
+      "move_pct": 7.24,
+      "price": 256.5,
+      "session": "regular",
+      "trigger": "Big move; no clear news - possibly AI-optics flow",
+      "headline": "",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-11T15:50:00Z",
+      "ticker": "EQNR",
+      "move_pct": -6.45,
+      "price": 36.87,
+      "session": "regular",
+      "trigger": "Big move; likely oil selloff, no headline verified",
+      "headline": "",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-11T15:50:00Z",
+      "ticker": "APA",
+      "move_pct": -6.42,
+      "price": 40.78,
+      "session": "regular",
+      "trigger": "Big move; likely oil selloff, no headline verified",
+      "headline": "",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-11T14:50:00Z",
       "ticker": "UAL",
       "move_pct": 10.4,
@@ -655,7 +721,7 @@
       "move_pct": -10.07,
       "price": 25.62,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -666,7 +732,7 @@
       "move_pct": 7.92,
       "price": 119.22,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -677,7 +743,7 @@
       "move_pct": 7.07,
       "price": 47.08,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -688,7 +754,7 @@
       "move_pct": 6.87,
       "price": 68.93,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -699,7 +765,7 @@
       "move_pct": 6.45,
       "price": 94.71,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -710,7 +776,7 @@
       "move_pct": 6.41,
       "price": 117.73,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -1426,7 +1492,7 @@
       "price": 169.48,
       "session": "regular",
       "trigger": "Big move; no clear news, possibly sector flow",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -1437,7 +1503,7 @@
       "price": 27.63,
       "session": "regular",
       "trigger": "Big move; no clear news, likely cybersecurity sector flow",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -1976,7 +2042,7 @@
       "price": 30.51,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -1987,7 +2053,7 @@
       "price": 25.54,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -1998,7 +2064,7 @@
       "price": 31.88,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -2009,7 +2075,7 @@
       "price": 265.84,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -2020,7 +2086,7 @@
       "price": 206.22,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -2031,7 +2097,7 @@
       "price": 228.43,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -2042,7 +2108,7 @@
       "price": 75.62,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -2646,7 +2712,7 @@
       "move_pct": 8.18,
       "price": 146.98,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector/market flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
       "headline": "Charter Communications (CHTR) Stock Is Up 7.4% Today Without Company News",
       "url": "https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-stock-7-180017476.html",
       "action": "WATCH"
@@ -2679,7 +2745,7 @@
       "move_pct": 7.12,
       "price": 15.27,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector/market flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
       "headline": "No clear news; rate-sensitive mortgage lender",
       "url": "https://finance.yahoo.com/quote/RKT/",
       "action": "WATCH"
@@ -2701,7 +2767,7 @@
       "move_pct": 5.42,
       "price": 2.41,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector/market flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
       "headline": "No clear news",
       "url": "https://finance.yahoo.com/quote/BBD/",
       "action": "WATCH"
@@ -2712,7 +2778,7 @@
       "move_pct": 4.99,
       "price": 9.84,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector/market flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
       "headline": "No clear news",
       "url": "https://finance.yahoo.com/quote/VALE/",
       "action": "WATCH"
@@ -2723,7 +2789,7 @@
       "move_pct": 4.34,
       "price": 12.38,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector/market flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
       "headline": "No clear news",
       "url": "https://finance.yahoo.com/quote/NU/",
       "action": "WATCH"
@@ -4142,8 +4208,8 @@
       "move_pct": -8.89,
       "price": 81.37,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
-      "headline": "No clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
+      "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -4164,8 +4230,8 @@
       "move_pct": -6.66,
       "price": 11.21,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
-      "headline": "No clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
+      "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -4209,7 +4275,7 @@
       "price": 23.78,
       "session": "regular",
       "trigger": "Big move; broad tech/AI sell-off, no clear news",
-      "headline": "No clear news — possibly sector/market flow",
+      "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -4220,7 +4286,7 @@
       "price": 266.75,
       "session": "regular",
       "trigger": "Big move; broad tech/AI sell-off, no clear news",
-      "headline": "No clear news — possibly sector/market flow",
+      "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -4231,7 +4297,7 @@
       "price": 356.79,
       "session": "regular",
       "trigger": "Big move; broad tech/AI sell-off, no clear news",
-      "headline": "No clear news — possibly sector/market flow",
+      "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -4242,7 +4308,7 @@
       "price": 113.95,
       "session": "regular",
       "trigger": "Big move; broad tech/AI sell-off, no clear news",
-      "headline": "No clear news — possibly sector/market flow",
+      "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -4406,7 +4472,7 @@
       "move_pct": 5.56,
       "price": 75.23,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector flow",
       "headline": "",
       "url": "",
       "action": "WATCH"
@@ -4428,7 +4494,7 @@
       "move_pct": 4.99,
       "price": 38.27,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector flow",
       "headline": "",
       "url": "",
       "action": "WATCH"
@@ -4439,8 +4505,8 @@
       "move_pct": -4.95,
       "price": 10.67,
       "session": "regular",
-      "trigger": "Big move: weak iron ore, Itaú BBA downgrade (3 days ago)",
-      "headline": "Here's Why Itaú BBA Downgraded Vale (VALE)",
+      "trigger": "Big move: weak iron ore, Ita\u00fa BBA downgrade (3 days ago)",
+      "headline": "Here's Why Ita\u00fa BBA Downgraded Vale (VALE)",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-ita-bba-downgraded-vale-205852941.html",
       "action": "WATCH"
     },
@@ -4803,7 +4869,7 @@
       "price": 54.95,
       "session": "pre",
       "trigger": "Big move; direction flipped; no clear news",
-      "headline": "no clear news — giveback after yesterday's surge",
+      "headline": "no clear news \u2014 giveback after yesterday's surge",
       "url": "",
       "action": "WATCH"
     },
@@ -4814,7 +4880,7 @@
       "price": 352.22,
       "session": "pre",
       "trigger": "Big move; direction flipped; AI-hardware giveback",
-      "headline": "no clear news — sector flow",
+      "headline": "no clear news \u2014 sector flow",
       "url": "",
       "action": "WATCH"
     },
@@ -4825,7 +4891,7 @@
       "price": 199.73,
       "session": "pre",
       "trigger": "Big move; direction flipped; momentum giveback",
-      "headline": "no clear news — sector flow",
+      "headline": "no clear news \u2014 sector flow",
       "url": "",
       "action": "WATCH"
     },
@@ -4836,7 +4902,7 @@
       "price": 776.39,
       "session": "pre",
       "trigger": "Big move; direction flipped; semis giveback",
-      "headline": "no clear news — sector flow",
+      "headline": "no clear news \u2014 sector flow",
       "url": "",
       "action": "WATCH"
     },
@@ -5177,7 +5243,7 @@
       "price": 34.53,
       "session": "regular",
       "trigger": "Big move + news: Q3 results, shares fall",
-      "headline": "On Holding Delivers Record Q3 Sales As Apparel Revenue Jumps 39% — Why ONON Stock Is Falling",
+      "headline": "On Holding Delivers Record Q3 Sales As Apparel Revenue Jumps 39% \u2014 Why ONON Stock Is Falling",
       "url": "https://finance.yahoo.com/markets/stocks/articles/holding-delivers-record-q3-sales-113240499.html",
       "action": "WATCH"
     },
@@ -5187,7 +5253,7 @@
       "move_pct": -7.41,
       "price": 16.3,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector flow",
       "headline": "",
       "url": "",
       "action": "WATCH"
@@ -5209,7 +5275,7 @@
       "move_pct": 4.39,
       "price": 215.71,
       "session": "regular",
-      "trigger": "Big move: no clear news — rebound after post-earnings drop",
+      "trigger": "Big move: no clear news \u2014 rebound after post-earnings drop",
       "headline": "Daiwa Securities Adjusts Price Target on Twilio to $230 From $277",
       "url": "https://finance.yahoo.com/markets/stocks/articles/daiwa-securities-adjusts-price-target-105419968.html",
       "action": "WATCH"
@@ -5432,72 +5498,6 @@
       "trigger": "Big move; home robot report",
       "headline": "Amazon Stock (AMZN) Climbs on New Home Robot Hiring Plans",
       "url": "https://stockanalysis.com/stocks/amzn/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-09T13:48:00Z",
-      "ticker": "NVDA",
-      "move_pct": -5.45,
-      "price": 176.46,
-      "session": "pre",
-      "trigger": "Big move + news: board probe of CEO Huang spy-targeting reports",
-      "headline": "Nvidia falls premarket as the Huang spy probe raises the question of who could succeed him",
-      "url": "https://stockanalysis.com/stocks/nvda/",
-      "action": "In report: Bullish"
-    },
-    {
-      "ts": "2026-11-06T18:48:00Z",
-      "ticker": "SPCX",
-      "move_pct": 7.22,
-      "price": 132.55,
-      "session": "regular",
-      "trigger": "Big move: AI/chip rebound after post-midterm selloff",
-      "headline": "SpaceX Soars 6% as AI Stocks Rebound From $420 Billion Post-Midterm Musk Selloff",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-soars-6-ai-stocks-161636365.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-06T17:47:00Z",
-      "ticker": "IONQ",
-      "move_pct": 15.23,
-      "price": 30.46,
-      "session": "regular",
-      "trigger": "Big move + news: Q3 beat, higher guidance",
-      "headline": "IonQ's Q3 Beat, Higher Guidance Supported by Superion 256 Demand, Morgan Stanley Says",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ionq-apos-q3-beat-higher-160951629.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-06T17:47:00Z",
-      "ticker": "TEAM",
-      "move_pct": -15.15,
-      "price": 155.52,
-      "session": "regular",
-      "trigger": "Big move + news: FY27 growth outlook slows despite beat",
-      "headline": "Atlassian shares fall about 14% as fiscal 2027 growth outlook slows sharply",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/atlassian-stocks-fall-14-fiscal-170437162.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-06T17:47:00Z",
-      "ticker": "MCHP",
-      "move_pct": -14.85,
-      "price": 55.22,
-      "session": "regular",
-      "trigger": "Big move + news: Q2 beat, sell-off on outlook/supply constraints",
-      "headline": "MCHP Q2 Earnings Beat Estimates, Revenues Rise on Demand Recovery",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mchp-q2-earnings-beat-estimates-152400781.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-06T17:47:00Z",
-      "ticker": "HALO",
-      "move_pct": -14.7,
-      "price": 104.89,
-      "session": "regular",
-      "trigger": "Big move; reason unclear (earnings day)",
-      "headline": "Halozyme reaffirms zero to minimal impact on royalty revenue from Medicare negotiation",
-      "url": "https://finance.yahoo.com/healthcare/articles/halozyme-reaffirms-projects-zero-minimal-150400152.html",
       "action": "WATCH"
     }
   ]
