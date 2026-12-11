@@ -1,6 +1,17 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-11T18:47:00Z",
+      "ticker": "NU",
+      "move_pct": 4.25,
+      "price": 12.75,
+      "session": "regular",
+      "trigger": "Big move: +4.25% vs prev close; no confirmed same-day catalyst",
+      "headline": "Nu Holdings Doubles Its Buyback, But Can It Overcome Brazil's Political Risks?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-doubles-buyback-overcome-142000768.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-11T17:49:00Z",
       "ticker": "META",
       "move_pct": 5.29,
@@ -5487,17 +5498,6 @@
       "trigger": "Big move: rebound after ~30% weekly drop",
       "headline": "Barron's: memory-chip competition fears may be overstated",
       "url": "https://stockanalysis.com/stocks/mu/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-09T15:47:00Z",
-      "ticker": "TSLA",
-      "move_pct": 5.62,
-      "price": 378.34,
-      "session": "regular",
-      "trigger": "Big move: Cybertruck/robotaxi news",
-      "headline": "Musk: Cybertruck refunds, line to close; robotaxi expands to San Antonio",
-      "url": "https://stockanalysis.com/stocks/tsla/",
       "action": "WATCH"
     }
   ]
