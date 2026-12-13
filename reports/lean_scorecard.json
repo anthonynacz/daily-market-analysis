@@ -118,5 +118,15 @@
   "conf": 2,
   "movePct": 8.94,
   "result": "MISS"
+ },
+ {
+  "reportDate": "2026-12-09",
+  "eventDate": "2026-12-10",
+  "id": "c7",
+  "ticker": "COST",
+  "lean": "BULLISH",
+  "conf": 1,
+  "movePct": -1.64,
+  "result": "MISS"
  }
 ]
