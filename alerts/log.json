@@ -1,6 +1,39 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-14T16:47:00Z",
+      "ticker": "SKYD",
+      "move_pct": 11.4,
+      "price": 7.87,
+      "session": "regular",
+      "trigger": "Big move: +11.4%; no clear news - possibly sector/market flow",
+      "headline": "SKYD Stock Heads For A Green Week: Director Adds Shares As Skydance Inks Deal With 'Avatar' Fame James Cameron",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/skyd-stock-heads-green-week-065215030.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-14T16:47:00Z",
+      "ticker": "DDOG",
+      "move_pct": 8.22,
+      "price": 178.95,
+      "session": "regular",
+      "trigger": "Big move: +8.2%; software rebound",
+      "headline": "Cloudflare Soars 7%, Datadog Up 10% as Software Rebounds From a Sell-Off",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-soars-7-datadog-10-153119897.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-14T16:47:00Z",
+      "ticker": "CMG",
+      "move_pct": -7.04,
+      "price": 37.2,
+      "session": "regular",
+      "trigger": "Big move: -7.0%; no clear news - possibly sector/market flow",
+      "headline": "Chipotle Unveils AI-Powered 'Cook to Needs' Tool, Names VP of AI",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chipotle-unveils-ai-powered-cook-130318005.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-14T14:48:00Z",
       "ticker": "AVGO",
       "move_pct": 4.22,
@@ -5466,39 +5499,6 @@
       "headline": "Jensen Huang's spy scandal may cost Nvidia the China chip fight it was winning",
       "url": "https://finance.yahoo.com/markets/article/jensen-huangs-spy-scandal-may-cost-nvidia-the-china-chip-fight-it-was-winning-121310306.html",
       "action": "In report: Neutral"
-    },
-    {
-      "ts": "2026-11-10T14:48:00Z",
-      "ticker": "GEV",
-      "move_pct": -6.92,
-      "price": 771.94,
-      "session": "regular",
-      "trigger": "Big move: no clear news - possibly sector flow",
-      "headline": "Musk: SoftBank Is Defaulting on Their Turbine Orders",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/musk-softbank-defaulting-turbine-orders-195332761.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-10T14:48:00Z",
-      "ticker": "SE",
-      "move_pct": 6.22,
-      "price": 82.8,
-      "session": "regular",
-      "trigger": "Big move + news: Q3 2026 earnings",
-      "headline": "Sea Limited Reports Third Quarter 2026 Results",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sea-limited-reports-third-quarter-113000884.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-10T14:48:00Z",
-      "ticker": "TTWO",
-      "move_pct": 3.81,
-      "price": 215.3,
-      "session": "regular",
-      "trigger": "News reaction: earnings, GTA VI preorders",
-      "headline": "Take-Two Shares Rise Over 3% After Quarterly Results as GTA VI November 19 Release Confirmed",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/two-shares-rise-over-3-113921042.html",
-      "action": "In report events: WATCH"
     }
   ]
 }
