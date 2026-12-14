@@ -1,6 +1,50 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-14T17:47:00Z",
+      "ticker": "TTWO",
+      "move_pct": -6.3,
+      "price": 217.35,
+      "session": "regular",
+      "trigger": "Big move: -6.3%; no clear news - possibly sector/market flow",
+      "headline": "Take-Two Stock Trades at 26.93X P/E: Should You Buy, Sell or Hold?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/two-stock-trades-26-93x-150700107.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-14T17:47:00Z",
+      "ticker": "SNOW",
+      "move_pct": 5.83,
+      "price": 280.46,
+      "session": "regular",
+      "trigger": "Big move: +5.8%; software rebound",
+      "headline": "Cloudflare Soars 7%, Datadog Up 10% as Software Rebounds From a Sell-Off",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-soars-7-datadog-10-153119897.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-14T17:47:00Z",
+      "ticker": "CEG",
+      "move_pct": 5.7,
+      "price": 238.8,
+      "session": "regular",
+      "trigger": "Big move: +5.7%; no clear news - possibly sector/market flow",
+      "headline": "No clear news",
+      "url": "https://finance.yahoo.com/quote/CEG/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-14T17:47:00Z",
+      "ticker": "PDD",
+      "move_pct": -5.75,
+      "price": 86.26,
+      "session": "regular",
+      "trigger": "Big move: -5.8%; no clear news - possibly sector/market flow",
+      "headline": "No clear news",
+      "url": "https://finance.yahoo.com/quote/PDD/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-14T16:47:00Z",
       "ticker": "SKYD",
       "move_pct": 11.4,
@@ -5455,50 +5499,6 @@
       "headline": "On Holding Delivers Record Q3 Sales As Apparel Revenue Jumps 39% — Why ONON Stock Is Falling",
       "url": "https://finance.yahoo.com/markets/stocks/articles/holding-delivers-record-q3-sales-113240499.html",
       "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-10T15:48:00Z",
-      "ticker": "HMY",
-      "move_pct": -7.41,
-      "price": 16.3,
-      "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector flow",
-      "headline": "",
-      "url": "",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-10T15:48:00Z",
-      "ticker": "GPN",
-      "move_pct": 4.58,
-      "price": 102.25,
-      "session": "regular",
-      "trigger": "Big move: analyst PT changes",
-      "headline": "Mizuho Adjusts Price Target on Global Payments to $115 From $110",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-adjusts-price-target-global-112834478.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-10T15:48:00Z",
-      "ticker": "TWLO",
-      "move_pct": 4.39,
-      "price": 215.71,
-      "session": "regular",
-      "trigger": "Big move: no clear news — rebound after post-earnings drop",
-      "headline": "Daiwa Securities Adjusts Price Target on Twilio to $230 From $277",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/daiwa-securities-adjusts-price-target-105419968.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-10T14:48:00Z",
-      "ticker": "NVDA",
-      "move_pct": -4.38,
-      "price": 170.84,
-      "session": "regular",
-      "trigger": "Big move: Huang spy probe / China chip limits",
-      "headline": "Jensen Huang's spy scandal may cost Nvidia the China chip fight it was winning",
-      "url": "https://finance.yahoo.com/markets/article/jensen-huangs-spy-scandal-may-cost-nvidia-the-china-chip-fight-it-was-winning-121310306.html",
-      "action": "In report: Neutral"
     }
   ]
 }
