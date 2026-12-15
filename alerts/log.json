@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-15T19:47:00Z",
+      "ticker": "OKTA",
+      "move_pct": 6.28,
+      "price": 208.66,
+      "session": "regular",
+      "trigger": "Big move; no clear news, possibly sector flow",
+      "headline": "What Is Behind Okta's Record Operating Margin? (Trefis)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/behind-oktas-record-operating-margin-125940523.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-15T19:47:00Z",
+      "ticker": "FLEX",
+      "move_pct": 6.02,
+      "price": 75.85,
+      "session": "regular",
+      "trigger": "Big move; no clear news, possibly tech/AI-infrastructure flow",
+      "headline": "Flex Targets 7% Margin as Axiom Spin-Off Reshapes $21 Billion Business (MarketBeat)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/flex-targets-7-margin-axiom-071213899.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-15T18:47:00Z",
       "ticker": "RBRK",
       "move_pct": 8.78,
@@ -5476,28 +5498,6 @@
       "trigger": "Big move (no clear news - possibly sector flow)",
       "headline": "MU, AMD, AVGO, Other Chip Stocks Surge As CoreWeave Earnings Reignite AI Trade",
       "url": "https://finance.yahoo.com/technology/ai/articles/mu-amd-avgo-other-chip-134142335.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-11T15:50:00Z",
-      "ticker": "MRVL",
-      "move_pct": 10.0,
-      "price": 169.84,
-      "session": "regular",
-      "trigger": "Big move (no clear news - possibly sector flow)",
-      "headline": "MU, AMD, AVGO, Other Chip Stocks Surge As CoreWeave Earnings Reignite AI Trade",
-      "url": "https://finance.yahoo.com/technology/ai/articles/mu-amd-avgo-other-chip-134142335.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-11T15:50:00Z",
-      "ticker": "MU",
-      "move_pct": 12.03,
-      "price": 812.32,
-      "session": "regular",
-      "trigger": "Big move (CoreWeave-driven AI rebound)",
-      "headline": "Why Micron Stock Popped Today",
-      "url": "https://www.fool.com/investing/2026/11/11/why-micron-stock-popped-today/",
       "action": "WATCH"
     }
   ]
