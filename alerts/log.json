@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-15T15:47:00Z",
+      "ticker": "PFE",
+      "move_pct": -4.09,
+      "price": 26.82,
+      "session": "regular",
+      "trigger": "Big move: -4.1%; 2027 guidance below expectations",
+      "headline": "Pfizer Forecasts 2027 Earnings Below Expectations as Patent Expirations Expected to Cost $5 Billion",
+      "url": "https://finance.yahoo.com/quote/PFE/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-15T15:47:00Z",
+      "ticker": "ANT",
+      "move_pct": 3.53,
+      "price": 127.56,
+      "session": "regular",
+      "trigger": "News reaction: +3.5%; first IPO lock-up expiry vs Nasdaq-100 inclusion",
+      "headline": "Anthropic Soars 7% on Lockup Day as Oracle Lifts AI",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-soars-7-lockup-day-152559793.html",
+      "action": "In report: HOLD, do not chase into lock-up"
+    },
+    {
       "ts": "2026-12-15T13:50:00Z",
       "ticker": "ORCL",
       "move_pct": 5.3,
@@ -5476,28 +5498,6 @@
       "trigger": "Big move; no clear news (Wells Fargo PT raise only)",
       "headline": "Charter Communications Shares Climb Following Wells Fargo Price Target Raise",
       "url": "https://www.marketbeat.com/instant-alerts/price-charter-communications-nasdaq-chtr-shares-climb-54-following-analyst-upgrade-2026-11-10/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-10T19:48:00Z",
-      "ticker": "TTWO",
-      "move_pct": 8.08,
-      "price": 224.16,
-      "session": "regular",
-      "trigger": "News reaction: FQ2 results, GTA VI pre-orders above expectations (grown from +3.81%)",
-      "headline": "Take-Two stock rises on 'unprecedented' preorders for 'Grand Theft Auto VI'",
-      "url": "https://finance.yahoo.com/markets/stocks/article/take-two-stock-rises-on-unprecedented-preorders-for-grand-theft-auto-vi-160644526.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-10T19:48:00Z",
-      "ticker": "CDE",
-      "move_pct": -6.53,
-      "price": 15.38,
-      "session": "regular",
-      "trigger": "Big move; no clear news - possibly sector flow",
-      "headline": "no clear news",
-      "url": "https://finance.yahoo.com/quote/CDE/",
       "action": "WATCH"
     }
   ]
