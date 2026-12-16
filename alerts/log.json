@@ -1,6 +1,39 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-16T16:47:00Z",
+      "ticker": "SNDK",
+      "move_pct": 8.76,
+      "price": 89.46,
+      "session": "regular",
+      "trigger": "Big move: memory stocks rebound ahead of Micron earnings",
+      "headline": "Sandisk Up 4%, SK Hynix Up 5% as Memory Stocks Rebound Ahead of Micron Earnings",
+      "url": "https://finance.yahoo.com/quote/SNDK/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-16T16:47:00Z",
+      "ticker": "TRMB",
+      "move_pct": 8.7,
+      "price": 56.09,
+      "session": "regular",
+      "trigger": "News reaction: $2.2B segment sale and $1.7B buyback",
+      "headline": "Trimble Strikes $2.2 Billion in Asset Sales, Unveils $1.7 Billion Buyback",
+      "url": "https://finance.yahoo.com/quote/TRMB/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-16T16:47:00Z",
+      "ticker": "STM",
+      "move_pct": 7.83,
+      "price": 43.09,
+      "session": "regular",
+      "trigger": "News reaction: second AWS laser deal with Amazon warrants",
+      "headline": "STMicroelectronics lands second multibillion-dollar AWS deal for AI data center lasers",
+      "url": "https://stockanalysis.com/stocks/stm/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-16T15:47:00Z",
       "ticker": "HEI",
       "move_pct": -7.13,
@@ -5465,39 +5498,6 @@
       "trigger": "Big move; direction flipped; semis giveback",
       "headline": "no clear news — sector flow",
       "url": "",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-11T18:55:00Z",
-      "ticker": "CRWV",
-      "move_pct": 26.41,
-      "price": 61.6,
-      "session": "regular",
-      "trigger": "News reaction: earnings beat/raised outlook; grew another full threshold",
-      "headline": "CoreWeave extends gains, stock soars 25%",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-11-dow-sp-500-nasdaq-nvidia-treasurys-veterans-day-140638547.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-11T18:55:00Z",
-      "ticker": "BE",
-      "move_pct": 16.31,
-      "price": 215.66,
-      "session": "regular",
-      "trigger": "Big move; AI sector flow, no clear company news",
-      "headline": "Stock market today: chip stocks rally after CoreWeave earnings",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-11-dow-sp-500-nasdaq-nvidia-treasurys-veterans-day-140638547.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-11T18:55:00Z",
-      "ticker": "DELL",
-      "move_pct": 14.84,
-      "price": 383.99,
-      "session": "regular",
-      "trigger": "Big move; AI-server sector flow, no clear company news",
-      "headline": "Stock market today: chip stocks rally after CoreWeave earnings",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-11-dow-sp-500-nasdaq-nvidia-treasurys-veterans-day-140638547.html",
       "action": "WATCH"
     }
   ]
