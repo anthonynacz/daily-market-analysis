@@ -1,6 +1,50 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-16T15:47:00Z",
+      "ticker": "HEI",
+      "move_pct": -7.13,
+      "price": 332.0,
+      "session": "regular",
+      "trigger": "News reaction: FQ4 beat but cash flow/aftermarket worries",
+      "headline": "HEICO stock drops despite fourth-quarter earnings beat",
+      "url": "https://www.investing.com/news/earnings/heico-stock-drops-despite-fourthquarter-earnings-beat-5088441",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-16T15:47:00Z",
+      "ticker": "MU",
+      "move_pct": 5.86,
+      "price": 786.84,
+      "session": "regular",
+      "trigger": "Big move + news: $8.5B Apple memory deal",
+      "headline": "Micron, Apple sign $8.5 billion deal for US-made memory chips",
+      "url": "https://www.reuters.com/business/retail-consumer/micron-apple-sign-85-billion-deal-us-made-memory-chips-2026-12-16/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-16T15:47:00Z",
+      "ticker": "AMD",
+      "move_pct": 5.66,
+      "price": 439.31,
+      "session": "regular",
+      "trigger": "Big move (chip sector rally, no AMD-specific news)",
+      "headline": "Chip stocks SanDisk, Micron, Nvidia, and AMD are rising in premarket",
+      "url": "https://www.tipranks.com/news/chip-stocks-sandisk-micron-nvidia-and-amd-are-rising-in-pre-market-on-december-16-heres-why",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-16T15:47:00Z",
+      "ticker": "CRM",
+      "move_pct": -4.35,
+      "price": 154.1,
+      "session": "regular",
+      "trigger": "Big move + news: KeyBanc downgrade",
+      "headline": "Salesforce stock is downgraded to Sell as AI push threatens core software",
+      "url": "https://www.barrons.com/articles/salesforce-stock-sell-ai-software-55c5694e",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-16T14:47:00Z",
       "ticker": "JBL",
       "move_pct": 13.18,
@@ -5452,50 +5496,6 @@
       "price": 383.99,
       "session": "regular",
       "trigger": "Big move; AI-server sector flow, no clear company news",
-      "headline": "Stock market today: chip stocks rally after CoreWeave earnings",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-11-dow-sp-500-nasdaq-nvidia-treasurys-veterans-day-140638547.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-11T18:55:00Z",
-      "ticker": "ARM",
-      "move_pct": 13.91,
-      "price": 206.74,
-      "session": "regular",
-      "trigger": "Big move; chip sector flow, no clear company news",
-      "headline": "Stock market today: chip stocks rally after CoreWeave earnings",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-11-dow-sp-500-nasdaq-nvidia-treasurys-veterans-day-140638547.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-11T18:55:00Z",
-      "ticker": "STX",
-      "move_pct": 12.22,
-      "price": 562.93,
-      "session": "regular",
-      "trigger": "Big move; storage/memory flow, no clear company news",
-      "headline": "Stock market today: chip stocks rally after CoreWeave earnings",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-11-dow-sp-500-nasdaq-nvidia-treasurys-veterans-day-140638547.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-11T18:55:00Z",
-      "ticker": "WDC",
-      "move_pct": 10.0,
-      "price": 318.12,
-      "session": "regular",
-      "trigger": "Big move; storage/memory flow, no clear company news",
-      "headline": "Stock market today: chip stocks rally after CoreWeave earnings",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-11-dow-sp-500-nasdaq-nvidia-treasurys-veterans-day-140638547.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-11T16:55:00Z",
-      "ticker": "SNDK",
-      "move_pct": 16.81,
-      "price": 1004.54,
-      "session": "regular",
-      "trigger": "AI/memory sector rally after CoreWeave results; no company-specific news",
       "headline": "Stock market today: chip stocks rally after CoreWeave earnings",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-11-dow-sp-500-nasdaq-nvidia-treasurys-veterans-day-140638547.html",
       "action": "WATCH"
