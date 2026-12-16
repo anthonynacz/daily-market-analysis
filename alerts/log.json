@@ -1,6 +1,17 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-16T14:47:00Z",
+      "ticker": "JBL",
+      "move_pct": 13.18,
+      "price": 268.93,
+      "session": "regular",
+      "trigger": "Big move + news reaction: FQ1 FY27 beat, raised 2027 outlook",
+      "headline": "Jabil stock surges on strong Q1 beat, raised outlook",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-stock-surges-strong-q1-130856239.html",
+      "action": "WATCH (report event: MIXED, 50-day $261.95)"
+    },
+    {
       "ts": "2026-12-16T13:47:00Z",
       "ticker": "UNH",
       "move_pct": -3.63,
@@ -5487,17 +5498,6 @@
       "trigger": "AI/memory sector rally after CoreWeave results; no company-specific news",
       "headline": "Stock market today: chip stocks rally after CoreWeave earnings",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-11-dow-sp-500-nasdaq-nvidia-treasurys-veterans-day-140638547.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-11T16:55:00Z",
-      "ticker": "AMD",
-      "move_pct": 7.5,
-      "price": 553.85,
-      "session": "regular",
-      "trigger": "Chip rally after CoreWeave + Oppenheimer upgrade",
-      "headline": "Why is Advanced Micro Devices stock surging today?",
-      "url": "https://ca.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-surging-today-93CH-4950637",
       "action": "WATCH"
     }
   ]
