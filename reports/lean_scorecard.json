@@ -128,5 +128,25 @@
   "conf": 1,
   "movePct": -1.64,
   "result": "MISS"
+ },
+ {
+  "reportDate": "2026-12-13",
+  "eventDate": "2026-12-14",
+  "id": "t5",
+  "ticker": "ORCL",
+  "lean": "BEARISH",
+  "conf": 1,
+  "movePct": 9.86,
+  "result": "MISS"
+ },
+ {
+  "reportDate": "2026-12-14",
+  "eventDate": "2026-12-15",
+  "id": "t6",
+  "ticker": "ANT",
+  "lean": "BEARISH",
+  "conf": 1,
+  "movePct": 4.88,
+  "result": "MISS"
  }
 ]
