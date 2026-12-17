@@ -1,6 +1,61 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-17T12:50:00Z",
+      "ticker": "NVDA",
+      "move_pct": 4.66,
+      "price": 129.02,
+      "session": "pre",
+      "trigger": "Big move: Anthropic $17B chip financing report + Lutnick testimony",
+      "headline": "Nvidia shares rise premarket on report of $17 billion Anthropic financing talks",
+      "url": "https://www.cmelitegroup.com/trends-and-insights/nvidia-shares-rise-premarket-on-report-of-17-billion-anthropic-financing-talks-ahead-of-lutnick-testimony/",
+      "action": "In report: WATCH (export-control event)"
+    },
+    {
+      "ts": "2026-12-17T12:50:00Z",
+      "ticker": "MRNA",
+      "move_pct": 22.92,
+      "price": 271.45,
+      "session": "pre",
+      "trigger": "News: bladder cancer vaccine + Keytruda mid-stage data",
+      "headline": "Stocks making the biggest moves premarket",
+      "url": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-17T12:50:00Z",
+      "ticker": "LEN",
+      "move_pct": -7.69,
+      "price": 64.55,
+      "session": "pre",
+      "trigger": "Big move: FQ4 revenue miss",
+      "headline": "Stocks making the biggest moves premarket",
+      "url": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-17T12:50:00Z",
+      "ticker": "ACN",
+      "move_pct": 6.5,
+      "price": 235.22,
+      "session": "pre",
+      "trigger": "Big move: FQ1 beat, soft Q2 guide",
+      "headline": "Why Is Accenture Stock Surging Thursday?",
+      "url": "https://www.benzinga.com/markets/earnings/26/12/64241709/accentures-strong-bookings-fuel-stock-rally",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-17T12:50:00Z",
+      "ticker": "MRK",
+      "move_pct": 2.85,
+      "price": 138.1,
+      "session": "pre",
+      "trigger": "News: Keytruda combo bladder cancer read-out",
+      "headline": "Stocks making the biggest moves premarket",
+      "url": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-16T18:50:00Z",
       "ticker": "ALKS",
       "move_pct": 24.8,
@@ -5443,61 +5498,6 @@
       "trigger": "Big move: quantum selloff after Rigetti CEO says ROI not yet proven",
       "headline": "Rigetti Falls 5% After CEO Admits Quantum Can't Yet Prove ROI; IonQ Sinks 8%, D-Wave Slides 5%",
       "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-falls-5-ceo-admits-175549839.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-12T19:48:00Z",
-      "ticker": "CLS",
-      "move_pct": 5.29,
-      "price": 255.77,
-      "session": "regular",
-      "trigger": "Big move: no clear news, possibly AI-hardware sector flow",
-      "headline": "",
-      "url": "",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-12T19:48:00Z",
-      "ticker": "STLA",
-      "move_pct": -5.23,
-      "price": 3.895,
-      "session": "regular",
-      "trigger": "Big move: no same-day catalyst confirmed; Brampton plant sale backlash",
-      "headline": "Stellantis confirms sale of Brampton plant, amid union anger",
-      "url": "https://finance.yahoo.com/economy/policy/articles/stellantis-confirms-sale-brampton-plant-184500952.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-12T19:48:00Z",
-      "ticker": "ANET",
-      "move_pct": 4.76,
-      "price": 206.04,
-      "session": "regular",
-      "trigger": "Big move: no clear news, possibly AI-hardware sector flow",
-      "headline": "",
-      "url": "",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-12T19:48:00Z",
-      "ticker": "VG",
-      "move_pct": 4.72,
-      "price": 13.26,
-      "session": "regular",
-      "trigger": "Big move: no clear news, possibly energy/LNG sector flow",
-      "headline": "",
-      "url": "",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-12T18:47:00Z",
-      "ticker": "GPN",
-      "move_pct": -10.45,
-      "price": 89.75,
-      "session": "regular",
-      "trigger": "Big move + news: CD&R and GTCR abandon takeover talks",
-      "headline": "Global Payments falls 9% as CD&R, GTCR abandon takeover talks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/global-payments-falls-9-cd-174216727.html",
       "action": "WATCH"
     }
   ]
