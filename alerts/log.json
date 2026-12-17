@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-17T17:50:00Z",
+      "ticker": "SNDK",
+      "move_pct": 6.17,
+      "price": 97.69,
+      "session": "regular",
+      "trigger": "Big move; no clear news, chip sector flow (NVDA +10%)",
+      "headline": "Sandisk quote and news (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/quote/SNDK/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-17T17:50:00Z",
+      "ticker": "NOK",
+      "move_pct": 4.88,
+      "price": 8.07,
+      "session": "regular",
+      "trigger": "Big move; BT Group partnership extended to 2034",
+      "headline": "Nokia extends BT Group partnership through 2034",
+      "url": "https://finance.yahoo.com/quote/NOK/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-17T16:50:00Z",
       "ticker": "MU",
       "move_pct": 4.46,
@@ -5472,28 +5494,6 @@
       "ticker": "ARM",
       "move_pct": -5.8,
       "price": 188.39,
-      "session": "regular",
-      "trigger": "Big move, chip selloff",
-      "headline": "AMD Tumbles 11%, Broadcom and Intel Slide 6% as Chip Rally Reverses",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-tumbles-11-broadcom-intel-165611982.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-13T17:48:00Z",
-      "ticker": "AVGO",
-      "move_pct": -5.2,
-      "price": 345.36,
-      "session": "regular",
-      "trigger": "Big move + Rothschild Redburn downgrade",
-      "headline": "Broadcom Sinks 7% as Rothschild Redburn Downgrade Slashes Target to $398",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-sinks-7-rothschild-redburn-160649946.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-13T17:48:00Z",
-      "ticker": "AMAT",
-      "move_pct": -4.6,
-      "price": 363.34,
       "session": "regular",
       "trigger": "Big move, chip selloff",
       "headline": "AMD Tumbles 11%, Broadcom and Intel Slide 6% as Chip Rally Reverses",
