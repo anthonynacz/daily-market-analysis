@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-17T14:50:00Z",
+      "ticker": "NVDA",
+      "move_pct": 8.98,
+      "price": 134.35,
+      "session": "regular",
+      "trigger": "Big move: growth of >1 threshold since pre-market alert; chip rally ahead of Lutnick hearing and Micron earnings",
+      "headline": "Nvidia Eyes Best Day Since Huang's Return Ahead of Micron Earnings",
+      "url": "https://finance.yahoo.com/m/0c3a6ea7-e7cb-3fa4-9cdd-fc45008f5716/nvidia-eyes-best-day-since.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-17T14:50:00Z",
+      "ticker": "ARM",
+      "move_pct": 11.82,
+      "price": 190.98,
+      "session": "regular",
+      "trigger": "Big move: no clear news, semiconductor rally",
+      "headline": "Arm Stocks Jump 8.81% as Chip Export Readout Extends Semiconductor Rally",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arm-stocks-jump-8-81-190132759.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-17T12:50:00Z",
       "ticker": "NVDA",
       "move_pct": 4.66,
@@ -5476,28 +5498,6 @@
       "trigger": "Big move: no clear news",
       "headline": "",
       "url": "",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-13T16:05:00Z",
-      "ticker": "INTC",
-      "move_pct": -6.02,
-      "price": 57.52,
-      "session": "regular",
-      "trigger": "Big move: chip-sector weakness",
-      "headline": "Nvidia stock slips as investors digest CEO exit, broader chip sector falls",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-investors-digest-ceo-exit-rest-of-chip-sector-falls-144818245.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-12T19:48:00Z",
-      "ticker": "IONQ",
-      "move_pct": -9.31,
-      "price": 30.89,
-      "session": "regular",
-      "trigger": "Big move: quantum selloff after Rigetti CEO says ROI not yet proven",
-      "headline": "Rigetti Falls 5% After CEO Admits Quantum Can't Yet Prove ROI; IonQ Sinks 8%, D-Wave Slides 5%",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-falls-5-ceo-admits-175549839.html",
       "action": "WATCH"
     }
   ]
