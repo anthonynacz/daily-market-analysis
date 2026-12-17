@@ -1,6 +1,50 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-17T20:47:00Z",
+      "ticker": "TEM",
+      "move_pct": 13.26,
+      "price": 66.11,
+      "session": "regular",
+      "trigger": "Big move: no clear news, possibly sector flow",
+      "headline": "Tempus AI intraday move (no catalyst found)",
+      "url": "https://finance.yahoo.com/quote/TEM/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-17T20:47:00Z",
+      "ticker": "HOOD",
+      "move_pct": 11.08,
+      "price": 71.76,
+      "session": "regular",
+      "trigger": "Big move; federal bank/trust charter application",
+      "headline": "Is Robinhood a bank now? What its new charter bid would do (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/article/is-robinhood-a-bank-now-what-its-new-charter-bid-would--and-wouldnt-do--for-your-money-190211033.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-17T20:47:00Z",
+      "ticker": "COHR",
+      "move_pct": 10.22,
+      "price": 285.44,
+      "session": "regular",
+      "trigger": "Big move; optical networking AI rally + BofA upgrade",
+      "headline": "Coherent Stocks Surge 9.56% as Optical Networking Names Lead AI Rally (GuruFocus)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-stocks-surge-9-56-175158452.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-17T20:47:00Z",
+      "ticker": "JBS",
+      "move_pct": -5.46,
+      "price": 12.99,
+      "session": "regular",
+      "trigger": "Big move; possible meat-sector investigation chatter",
+      "headline": "Market Chatter: Pilgrim's Pride Faces House Investigation (MT Newswires)",
+      "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-pilgrim-apos-pride-160019949.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-17T19:47:00Z",
       "ticker": "STX",
       "move_pct": 11.32,
@@ -5454,50 +5498,6 @@
       "trigger": "Big move + news: tighter US chip rules",
       "headline": "AMD, Broadcom stocks sink on tighter US chip rules, CoreWeave and Nebius shares drop",
       "url": "https://finance.yahoo.com/markets/stocks/articles/amd-broadcom-stocks-sink-on-tighter-us-chips-rules-coreweave-drops-143342994.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-16T15:47:00Z",
-      "ticker": "TSCO",
-      "move_pct": 4.99,
-      "price": 38.27,
-      "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector flow",
-      "headline": "",
-      "url": "",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-16T15:47:00Z",
-      "ticker": "VALE",
-      "move_pct": -4.95,
-      "price": 10.67,
-      "session": "regular",
-      "trigger": "Big move: weak iron ore, Itaú BBA downgrade (3 days ago)",
-      "headline": "Here's Why Itaú BBA Downgraded Vale (VALE)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-ita-bba-downgraded-vale-205852941.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-16T15:47:00Z",
-      "ticker": "NVDA",
-      "move_pct": -2.3,
-      "price": 159.1,
-      "session": "regular",
-      "trigger": "News reaction: tighter US chip rules",
-      "headline": "AMD, Broadcom stocks sink on tighter US chip rules, CoreWeave and Nebius shares drop",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-broadcom-stocks-sink-on-tighter-us-chips-rules-coreweave-drops-143342994.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-16T14:47:00Z",
-      "ticker": "INTC",
-      "move_pct": -4.69,
-      "price": 56.86,
-      "session": "regular",
-      "trigger": "Big move: shareholder class-action + AI-chip selloff",
-      "headline": "Intel (INTC) Hit With New Investor Lawsuit Over PC Weakness Disclosures",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-hit-investor-lawsuit-130730963.html",
       "action": "WATCH"
     }
   ]
