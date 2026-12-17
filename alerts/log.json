@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-17T19:47:00Z",
+      "ticker": "STX",
+      "move_pct": 11.32,
+      "price": 631.78,
+      "session": "regular",
+      "trigger": "Big move; storage names rally ahead of Micron report",
+      "headline": "Seagate Stocks Jump 8.77% as Storage Names Rally Before Micron's Report (GuruFocus)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stocks-jump-8-77-175642976.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-17T19:47:00Z",
+      "ticker": "SOFI",
+      "move_pct": 5.88,
+      "price": 12.69,
+      "session": "regular",
+      "trigger": "Big move; no clear news",
+      "headline": "No clear news - possibly sector/market flow",
+      "url": "https://finance.yahoo.com/quote/SOFI/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-17T18:47:00Z",
       "ticker": "ALAB",
       "move_pct": 14.69,
@@ -5476,28 +5498,6 @@
       "trigger": "Big move: shareholder class-action + AI-chip selloff",
       "headline": "Intel (INTC) Hit With New Investor Lawsuit Over PC Weakness Disclosures",
       "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-hit-investor-lawsuit-130730963.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-16T14:47:00Z",
-      "ticker": "SMCI",
-      "move_pct": -4.26,
-      "price": 25.72,
-      "session": "regular",
-      "trigger": "Big move: reported DOJ probe / Megaspeed scandal",
-      "headline": "Super Micro gets swept up in spreading Nvidia scandal",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-gets-swept-spreading-163249295.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-16T14:47:00Z",
-      "ticker": "NBIS",
-      "move_pct": -3.88,
-      "price": 111.38,
-      "session": "regular",
-      "trigger": "News reaction: Q3 guidance cut + chip rules",
-      "headline": "AMD, Broadcom stocks sink on tighter US chip rules, CoreWeave and Nebius shares drop",
-      "url": "https://finance.yahoo.com/markets/stocks/article/amd-broadcom-stocks-sink-on-tighter-us-chips-rules-coreweave-drops-143342994.html",
       "action": "WATCH"
     }
   ]
