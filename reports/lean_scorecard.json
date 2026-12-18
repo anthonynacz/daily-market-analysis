@@ -148,5 +148,45 @@
   "conf": 1,
   "movePct": 4.88,
   "result": "MISS"
+ },
+ {
+  "reportDate": "2026-12-15",
+  "eventDate": "2026-12-16",
+  "id": "c6",
+  "ticker": "LEN",
+  "lean": "BEARISH",
+  "conf": 1,
+  "movePct": -5.49,
+  "result": "HIT"
+ },
+ {
+  "reportDate": "2026-12-16",
+  "eventDate": "2026-12-17",
+  "id": "t9",
+  "ticker": "ACN",
+  "lean": "BEARISH",
+  "conf": 1,
+  "movePct": -3.13,
+  "result": "HIT"
+ },
+ {
+  "reportDate": "2026-12-16",
+  "eventDate": "2026-12-17",
+  "id": "c6",
+  "ticker": "GIS",
+  "lean": "BEARISH",
+  "conf": 2,
+  "movePct": 1.68,
+  "result": "MISS"
+ },
+ {
+  "reportDate": "2026-12-16",
+  "eventDate": "2026-12-17",
+  "id": "c7",
+  "ticker": "KMX",
+  "lean": "BEARISH",
+  "conf": 1,
+  "movePct": 13.9,
+  "result": "MISS"
  }
 ]
