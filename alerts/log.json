@@ -1,6 +1,72 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-18T18:47:00Z",
+      "ticker": "IONQ",
+      "move_pct": 9.44,
+      "price": 36.17,
+      "session": "regular",
+      "trigger": "Big move: no clear news, quantum sector flow",
+      "headline": "24/7 Wall St.: IonQ down 20% in 2026 despite today's jump",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-down-20-2026-despite-155015698.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-18T18:47:00Z",
+      "ticker": "RDDT",
+      "move_pct": 7.9,
+      "price": 108.48,
+      "session": "regular",
+      "trigger": "News reaction: Google data deal final stretch",
+      "headline": "TIKR: Reddit soars 6% as analysts cheer Google talks update",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/reddit-soars-6-analysts-cheer-163930184.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-18T18:47:00Z",
+      "ticker": "APP",
+      "move_pct": 7.6,
+      "price": 484.3,
+      "session": "regular",
+      "trigger": "News reaction: proposed $1.5B Criteo acquisition",
+      "headline": "TIKR: AppLovin still down for the year; Needham sees 22% upside after the Criteo bid",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-still-down-why-needham-135115540.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-18T18:47:00Z",
+      "ticker": "RCL",
+      "move_pct": 6.76,
+      "price": 327.85,
+      "session": "regular",
+      "trigger": "Big move: no clear news, cruise group sympathy",
+      "headline": "Yahoo Finance quote page (RCL)",
+      "url": "https://finance.yahoo.com/quote/RCL/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-18T18:47:00Z",
+      "ticker": "CHTR",
+      "move_pct": 6.79,
+      "price": 184.89,
+      "session": "regular",
+      "trigger": "Big move: no clear news, possibly sector flow",
+      "headline": "Yahoo Finance quote page (CHTR)",
+      "url": "https://finance.yahoo.com/quote/CHTR/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-18T18:47:00Z",
+      "ticker": "TEAM",
+      "move_pct": -4.68,
+      "price": 122.91,
+      "session": "regular",
+      "trigger": "Big move: no clear news, possibly software flow",
+      "headline": "Yahoo Finance quote page (TEAM)",
+      "url": "https://finance.yahoo.com/quote/TEAM/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-18T17:47:00Z",
       "ticker": "CCL",
       "move_pct": 7.0,
@@ -5432,72 +5498,6 @@
       "trigger": "Big move + news: Q3 revenue and adjusted profit missed",
       "headline": "Stocks making the biggest moves premarket: Disney, Home Depot, Nvidia & more",
       "url": "https://www.cnbc.com/2026/11/17/stocks-moving-the-most-today-live-updates.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-17T12:50:00Z",
-      "ticker": "HD",
-      "move_pct": -2.55,
-      "price": 338.88,
-      "session": "pre",
-      "trigger": "News reaction: CFO McPhail named CEO; Q3 beat",
-      "headline": "Stocks making the biggest moves premarket: Disney, Home Depot, Nvidia & more",
-      "url": "https://www.cnbc.com/2026/11/17/stocks-moving-the-most-today-live-updates.html",
-      "action": "In report: earnings event"
-    },
-    {
-      "ts": "2026-11-16T18:47:00Z",
-      "ticker": "SOFI",
-      "move_pct": -4.54,
-      "price": 14.72,
-      "session": "regular",
-      "trigger": "Big move: no clear news, sector/market flow",
-      "headline": "SoFi Planned for 2 Rate Cuts This Year and Got a Rate Hike. It Raised Its Guidance Anyway.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-planned-2-rate-cuts-215000185.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-16T18:47:00Z",
-      "ticker": "STLA",
-      "move_pct": -4.32,
-      "price": 3.655,
-      "session": "regular",
-      "trigger": "Big move: no clear news today",
-      "headline": "Canada Declares Stellantis in Default on Up to C$529 Million of Aid",
-      "url": "https://finance.yahoo.com/economy/policy/articles/canada-declares-stellantis-default-c-184640554.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-16T18:47:00Z",
-      "ticker": "NU",
-      "move_pct": -4.05,
-      "price": 12.69,
-      "session": "regular",
-      "trigger": "Big move: fade after Q3 earnings rally",
-      "headline": "Nu Holdings Stock Soars After Q3 Earnings: Is the Rally Worth Chasing?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-stock-soars-q3-154500473.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-16T17:46:00Z",
-      "ticker": "MSTR",
-      "move_pct": -7.73,
-      "price": 103.0,
-      "session": "regular",
-      "trigger": "Big move: Bitcoin selloff below Strategy cost basis",
-      "headline": "Strategy Sinks 8% as Bitcoin Selloff Deepens; Coinbase and MARA Fall 7%",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-sinks-8-bitcoin-selloff-140825125.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-16T16:47:00Z",
-      "ticker": "IONQ",
-      "move_pct": -7.79,
-      "price": 26.63,
-      "session": "regular",
-      "trigger": "Big move: quantum peers' weak Q3",
-      "headline": "D-Wave Revenue Rises 21% as Quarterly Bookings Drop 19% and Losses Widen",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/d-wave-revenue-rises-21-143537738.html",
       "action": "WATCH"
     }
   ]
