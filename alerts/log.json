@@ -1,6 +1,17 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-18T20:47:00Z",
+      "ticker": "ANT",
+      "move_pct": 7.62,
+      "price": 147.98,
+      "session": "regular",
+      "trigger": "Big move + news: Nasdaq-100 inclusion Dec 21 (fast entry)",
+      "headline": "Anthropic shares rise as Nasdaq-100 inclusion is scheduled for December 21 under fast-entry rule",
+      "url": "https://finviz.com/news/430113/anthropic-shares-rise-as-nasdaq-100-inclusion-is-scheduled-for-december-21-under-fast-entry-rule",
+      "action": "In report: event HOLD"
+    },
+    {
       "ts": "2026-12-18T18:47:00Z",
       "ticker": "IONQ",
       "move_pct": 9.44,
@@ -5485,17 +5496,6 @@
       "price": 219.77,
       "session": "pre",
       "trigger": "Big move: Reuters report on restricting Chinese data center equipment imports",
-      "headline": "Stocks making the biggest moves premarket: Disney, Home Depot, Nvidia & more",
-      "url": "https://www.cnbc.com/2026/11/17/stocks-moving-the-most-today-live-updates.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-17T12:50:00Z",
-      "ticker": "JD",
-      "move_pct": -7.41,
-      "price": 25.5,
-      "session": "pre",
-      "trigger": "Big move + news: Q3 revenue and adjusted profit missed",
       "headline": "Stocks making the biggest moves premarket: Disney, Home Depot, Nvidia & more",
       "url": "https://www.cnbc.com/2026/11/17/stocks-moving-the-most-today-live-updates.html",
       "action": "WATCH"
