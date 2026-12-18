@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-18T13:47:00Z",
+      "ticker": "MU",
+      "move_pct": -6.54,
+      "price": 803.59,
+      "session": "pre",
+      "trigger": "Big move + news reaction: FQ1 beat/guide, stock sold",
+      "headline": "Micron revenue grows 366% to $63.6B and guides to $68B, shares fall after hours",
+      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+      "action": "In report: Mixed/Bearish"
+    },
+    {
+      "ts": "2026-12-18T13:47:00Z",
+      "ticker": "SNDK",
+      "move_pct": -6.25,
+      "price": 90.51,
+      "session": "pre",
+      "trigger": "Big move; read-through from Micron selloff",
+      "headline": "Sandisk pre-market move (memory read-through, no company news)",
+      "url": "https://finance.yahoo.com/quote/SNDK/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-17T20:47:00Z",
       "ticker": "TEM",
       "move_pct": 13.26,
@@ -1733,7 +1755,7 @@
       "move_pct": -10.07,
       "price": 25.62,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -1744,7 +1766,7 @@
       "move_pct": 7.92,
       "price": 119.22,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -1755,7 +1777,7 @@
       "move_pct": 7.07,
       "price": 47.08,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -1766,7 +1788,7 @@
       "move_pct": 6.87,
       "price": 68.93,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -1777,7 +1799,7 @@
       "move_pct": 6.45,
       "price": 94.71,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -1788,7 +1810,7 @@
       "move_pct": 6.41,
       "price": 117.73,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -2504,7 +2526,7 @@
       "price": 169.48,
       "session": "regular",
       "trigger": "Big move; no clear news, possibly sector flow",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -2515,7 +2537,7 @@
       "price": 27.63,
       "session": "regular",
       "trigger": "Big move; no clear news, likely cybersecurity sector flow",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3054,7 +3076,7 @@
       "price": 30.51,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3065,7 +3087,7 @@
       "price": 25.54,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3076,7 +3098,7 @@
       "price": 31.88,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3087,7 +3109,7 @@
       "price": 265.84,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3098,7 +3120,7 @@
       "price": 206.22,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3109,7 +3131,7 @@
       "price": 228.43,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3120,7 +3142,7 @@
       "price": 75.62,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news — possibly sector/market flow",
+      "headline": "no clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3724,7 +3746,7 @@
       "move_pct": 8.18,
       "price": 146.98,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector/market flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
       "headline": "Charter Communications (CHTR) Stock Is Up 7.4% Today Without Company News",
       "url": "https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-stock-7-180017476.html",
       "action": "WATCH"
@@ -3757,7 +3779,7 @@
       "move_pct": 7.12,
       "price": 15.27,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector/market flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
       "headline": "No clear news; rate-sensitive mortgage lender",
       "url": "https://finance.yahoo.com/quote/RKT/",
       "action": "WATCH"
@@ -3779,7 +3801,7 @@
       "move_pct": 5.42,
       "price": 2.41,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector/market flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
       "headline": "No clear news",
       "url": "https://finance.yahoo.com/quote/BBD/",
       "action": "WATCH"
@@ -3790,7 +3812,7 @@
       "move_pct": 4.99,
       "price": 9.84,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector/market flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
       "headline": "No clear news",
       "url": "https://finance.yahoo.com/quote/VALE/",
       "action": "WATCH"
@@ -3801,7 +3823,7 @@
       "move_pct": 4.34,
       "price": 12.38,
       "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector/market flow",
+      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
       "headline": "No clear news",
       "url": "https://finance.yahoo.com/quote/NU/",
       "action": "WATCH"
@@ -5220,8 +5242,8 @@
       "move_pct": -8.89,
       "price": 81.37,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
-      "headline": "No clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
+      "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -5242,8 +5264,8 @@
       "move_pct": -6.66,
       "price": 11.21,
       "session": "regular",
-      "trigger": "Big move; no clear news — possibly sector/market flow",
-      "headline": "No clear news — possibly sector/market flow",
+      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
+      "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -5287,7 +5309,7 @@
       "price": 23.78,
       "session": "regular",
       "trigger": "Big move; broad tech/AI sell-off, no clear news",
-      "headline": "No clear news — possibly sector/market flow",
+      "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -5298,7 +5320,7 @@
       "price": 266.75,
       "session": "regular",
       "trigger": "Big move; broad tech/AI sell-off, no clear news",
-      "headline": "No clear news — possibly sector/market flow",
+      "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -5309,7 +5331,7 @@
       "price": 356.79,
       "session": "regular",
       "trigger": "Big move; broad tech/AI sell-off, no clear news",
-      "headline": "No clear news — possibly sector/market flow",
+      "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -5320,7 +5342,7 @@
       "price": 113.95,
       "session": "regular",
       "trigger": "Big move; broad tech/AI sell-off, no clear news",
-      "headline": "No clear news — possibly sector/market flow",
+      "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -5476,28 +5498,6 @@
       "trigger": "Big move + news: Q4 earnings / FY27 outlook",
       "headline": "Tyson Foods Soars 9% on Q4 Beat as Beef Losses Look Set to Ease in Fiscal 2027",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tyson-foods-soars-9-q4-151455805.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-16T15:47:00Z",
-      "ticker": "CNC",
-      "move_pct": 5.56,
-      "price": 75.23,
-      "session": "regular",
-      "trigger": "Big move: no clear news — possibly sector flow",
-      "headline": "",
-      "url": "",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-16T15:47:00Z",
-      "ticker": "CRWV",
-      "move_pct": -5.33,
-      "price": 50.3,
-      "session": "regular",
-      "trigger": "Big move + news: tighter US chip rules",
-      "headline": "AMD, Broadcom stocks sink on tighter US chip rules, CoreWeave and Nebius shares drop",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-broadcom-stocks-sink-on-tighter-us-chips-rules-coreweave-drops-143342994.html",
       "action": "WATCH"
     }
   ]
