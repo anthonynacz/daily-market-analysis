@@ -188,5 +188,15 @@
   "conf": 1,
   "movePct": 13.9,
   "result": "MISS"
+ },
+ {
+  "reportDate": "2026-12-17",
+  "eventDate": "2026-12-18",
+  "id": "f10",
+  "ticker": "EWJ",
+  "lean": "BEARISH",
+  "conf": 2,
+  "movePct": 0.29,
+  "result": "MISS"
  }
 ]
