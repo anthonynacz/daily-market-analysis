@@ -1,6 +1,17 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-21T19:47:00Z",
+      "ticker": "F",
+      "move_pct": 4.3,
+      "price": 12.37,
+      "session": "regular",
+      "trigger": "Big move; no clear news",
+      "headline": "No clear news \u2014 possibly sector/market flow",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-21T18:47:00Z",
       "ticker": "CHWY",
       "move_pct": 6.73,
@@ -5487,17 +5498,6 @@
       "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
       "headline": "No clear news \u2014 possibly sector/market flow",
       "url": "",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-17T19:48:00Z",
-      "ticker": "TME",
-      "move_pct": 6.14,
-      "price": 9.43,
-      "session": "regular",
-      "trigger": "News reaction; Q3 revenue miss, profit beat",
-      "headline": "Tencent Music posts mixed Q3 as revenue misses, profit beats forecasts",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tencent-music-posts-mixed-q3-102014115.html",
       "action": "WATCH"
     }
   ]
