@@ -1,6 +1,39 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-22T18:50:00Z",
+      "ticker": "ANT",
+      "move_pct": -7.67,
+      "price": 137.11,
+      "session": "regular",
+      "trigger": "Big move (chip export curbs / AI selloff)",
+      "headline": "Anthropic Sinks 7% as Chip Export Curbs Hit AI Stocks: Burry Says 'The AI Bubble Has Popped' (TIKR)",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "action": "In report: HOLD / WATCH"
+    },
+    {
+      "ts": "2026-12-22T18:50:00Z",
+      "ticker": "KLAC",
+      "move_pct": -6.27,
+      "price": 137.83,
+      "session": "regular",
+      "trigger": "Big move (chip-equipment selloff on export curbs)",
+      "headline": "no stock-specific headline verified; sector reaction to export-control package",
+      "url": "https://finance.yahoo.com/quote/KLAC/",
+      "action": "In report: SELL / AVOID chip equipment"
+    },
+    {
+      "ts": "2026-12-22T18:50:00Z",
+      "ticker": "CRWV",
+      "move_pct": -5.46,
+      "price": 51.87,
+      "session": "regular",
+      "trigger": "Big move (AI stocks on chip export bill)",
+      "headline": "CoreWeave Sinks 7% as 331-0 House Vote on Chip Export Bill Drags AI Stocks Lower (TIKR)",
+      "url": "https://finance.yahoo.com/quote/CRWV/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-22T17:47:00Z",
       "ticker": "SMH",
       "move_pct": -5.67,
@@ -5465,39 +5498,6 @@
       "trigger": "Big move: no clear news, possibly sector flow",
       "headline": "No clear news - possibly sector flow",
       "url": "https://finance.yahoo.com/quote/RBLX/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-18T15:47:00Z",
-      "ticker": "GLD",
-      "move_pct": -2.5,
-      "price": 343.66,
-      "session": "regular",
-      "trigger": "News reaction: gold at 1-yr low on hawkish Fed bets",
-      "headline": "Gold hits over one-year low on resilient dollar as hawkish Fed bets build",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-11-16/gold-hits-over-one-year-low-resilient-dollar-hawkish-fed-bets-build",
-      "action": "In report: Bearish"
-    },
-    {
-      "ts": "2026-11-18T15:47:00Z",
-      "ticker": "PANW",
-      "move_pct": 5.64,
-      "price": 326.72,
-      "session": "regular",
-      "trigger": "Big move: no clear news, cyber sector flow ahead of FQ1 earnings AMC",
-      "headline": "No clear news - possibly sector flow",
-      "url": "https://finance.yahoo.com/quote/PANW/",
-      "action": "In report: today event"
-    },
-    {
-      "ts": "2026-11-18T15:47:00Z",
-      "ticker": "TTWO",
-      "move_pct": 6.98,
-      "price": 218.16,
-      "session": "regular",
-      "trigger": "Big move: GTA VI strong reviews ahead of Nov 19 launch",
-      "headline": "Take-Two shares jump on GTA VI reviews",
-      "url": "https://finance.yahoo.com/quote/TTWO/",
       "action": "WATCH"
     }
   ]
