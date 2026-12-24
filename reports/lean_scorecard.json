@@ -198,5 +198,25 @@
   "conf": 2,
   "movePct": 0.29,
   "result": "MISS"
+ },
+ {
+  "reportDate": "2026-12-22",
+  "eventDate": "2026-12-23",
+  "id": "c7",
+  "ticker": "KBH",
+  "lean": "BEARISH",
+  "conf": 2,
+  "movePct": 2.3,
+  "result": "MISS"
+ },
+ {
+  "reportDate": "2026-12-22",
+  "eventDate": "2026-12-23",
+  "id": "f5",
+  "ticker": "TLT",
+  "lean": "BEARISH",
+  "conf": 1,
+  "movePct": 0.01,
+  "result": "PUSH"
  }
 ]
