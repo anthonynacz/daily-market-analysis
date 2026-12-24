@@ -1,6 +1,17 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-24T15:47:00Z",
+      "ticker": "ANT",
+      "move_pct": 4.19,
+      "price": 159.31,
+      "session": "regular",
+      "trigger": "Big move (>= 4%); no clear news, possibly sector/market flow",
+      "headline": "No clear news found",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-23T18:50:00Z",
       "ticker": "NVDA",
       "move_pct": 3.1,
@@ -227,7 +238,7 @@
       "price": 12.37,
       "session": "regular",
       "trigger": "Big move; no clear news",
-      "headline": "No clear news \u2014 possibly sector/market flow",
+      "headline": "No clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -238,7 +249,7 @@
       "price": 28.08,
       "session": "regular",
       "trigger": "Big move; no clear news",
-      "headline": "No clear news \u2014 possibly sector/market flow",
+      "headline": "No clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -249,7 +260,7 @@
       "price": 148.75,
       "session": "regular",
       "trigger": "Big move; no clear news",
-      "headline": "No clear news \u2014 possibly sector/market flow",
+      "headline": "No clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -260,7 +271,7 @@
       "price": 105.65,
       "session": "regular",
       "trigger": "Big move; no clear news",
-      "headline": "No clear news \u2014 possibly sector/market flow",
+      "headline": "No clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -271,7 +282,7 @@
       "price": 100.62,
       "session": "regular",
       "trigger": "Big move; no clear news",
-      "headline": "No clear news \u2014 possibly sector/market flow",
+      "headline": "No clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -282,7 +293,7 @@
       "price": 54.64,
       "session": "regular",
       "trigger": "Big move; no clear news",
-      "headline": "No clear news \u2014 possibly sector/market flow",
+      "headline": "No clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -293,7 +304,7 @@
       "price": 218.5,
       "session": "regular",
       "trigger": "Big move; no clear news",
-      "headline": "No clear news \u2014 possibly sector/market flow",
+      "headline": "No clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -304,7 +315,7 @@
       "price": 13.55,
       "session": "regular",
       "trigger": "Big move; no clear news",
-      "headline": "No clear news \u2014 possibly sector/market flow",
+      "headline": "No clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -2206,7 +2217,7 @@
       "move_pct": -10.07,
       "price": 25.62,
       "session": "regular",
-      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
+      "trigger": "Big move; no clear news — possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -2217,7 +2228,7 @@
       "move_pct": 7.92,
       "price": 119.22,
       "session": "regular",
-      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
+      "trigger": "Big move; no clear news — possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -2228,7 +2239,7 @@
       "move_pct": 7.07,
       "price": 47.08,
       "session": "regular",
-      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
+      "trigger": "Big move; no clear news — possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -2239,7 +2250,7 @@
       "move_pct": 6.87,
       "price": 68.93,
       "session": "regular",
-      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
+      "trigger": "Big move; no clear news — possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -2250,7 +2261,7 @@
       "move_pct": 6.45,
       "price": 94.71,
       "session": "regular",
-      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
+      "trigger": "Big move; no clear news — possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -2261,7 +2272,7 @@
       "move_pct": 6.41,
       "price": 117.73,
       "session": "regular",
-      "trigger": "Big move; no clear news \u2014 possibly sector/market flow",
+      "trigger": "Big move; no clear news — possibly sector/market flow",
       "headline": "No same-day headline found",
       "url": "",
       "action": "WATCH"
@@ -2977,7 +2988,7 @@
       "price": 169.48,
       "session": "regular",
       "trigger": "Big move; no clear news, possibly sector flow",
-      "headline": "no clear news \u2014 possibly sector/market flow",
+      "headline": "no clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -2988,7 +2999,7 @@
       "price": 27.63,
       "session": "regular",
       "trigger": "Big move; no clear news, likely cybersecurity sector flow",
-      "headline": "no clear news \u2014 possibly sector/market flow",
+      "headline": "no clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3527,7 +3538,7 @@
       "price": 30.51,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news \u2014 possibly sector/market flow",
+      "headline": "no clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3538,7 +3549,7 @@
       "price": 25.54,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news \u2014 possibly sector/market flow",
+      "headline": "no clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3549,7 +3560,7 @@
       "price": 31.88,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news \u2014 possibly sector/market flow",
+      "headline": "no clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3560,7 +3571,7 @@
       "price": 265.84,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news \u2014 possibly sector/market flow",
+      "headline": "no clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3571,7 +3582,7 @@
       "price": 206.22,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news \u2014 possibly sector/market flow",
+      "headline": "no clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3582,7 +3593,7 @@
       "price": 228.43,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news \u2014 possibly sector/market flow",
+      "headline": "no clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -3593,7 +3604,7 @@
       "price": 75.62,
       "session": "regular",
       "trigger": "Big move",
-      "headline": "no clear news \u2014 possibly sector/market flow",
+      "headline": "no clear news — possibly sector/market flow",
       "url": "",
       "action": "WATCH"
     },
@@ -4197,7 +4208,7 @@
       "move_pct": 8.18,
       "price": 146.98,
       "session": "regular",
-      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
+      "trigger": "Big move: no clear news — possibly sector/market flow",
       "headline": "Charter Communications (CHTR) Stock Is Up 7.4% Today Without Company News",
       "url": "https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-stock-7-180017476.html",
       "action": "WATCH"
@@ -4230,7 +4241,7 @@
       "move_pct": 7.12,
       "price": 15.27,
       "session": "regular",
-      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
+      "trigger": "Big move: no clear news — possibly sector/market flow",
       "headline": "No clear news; rate-sensitive mortgage lender",
       "url": "https://finance.yahoo.com/quote/RKT/",
       "action": "WATCH"
@@ -4252,7 +4263,7 @@
       "move_pct": 5.42,
       "price": 2.41,
       "session": "regular",
-      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
+      "trigger": "Big move: no clear news — possibly sector/market flow",
       "headline": "No clear news",
       "url": "https://finance.yahoo.com/quote/BBD/",
       "action": "WATCH"
@@ -4263,7 +4274,7 @@
       "move_pct": 4.99,
       "price": 9.84,
       "session": "regular",
-      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
+      "trigger": "Big move: no clear news — possibly sector/market flow",
       "headline": "No clear news",
       "url": "https://finance.yahoo.com/quote/VALE/",
       "action": "WATCH"
@@ -4274,7 +4285,7 @@
       "move_pct": 4.34,
       "price": 12.38,
       "session": "regular",
-      "trigger": "Big move: no clear news \u2014 possibly sector/market flow",
+      "trigger": "Big move: no clear news — possibly sector/market flow",
       "headline": "No clear news",
       "url": "https://finance.yahoo.com/quote/NU/",
       "action": "WATCH"
@@ -5487,17 +5498,6 @@
       "trigger": "Big move: gold/silver selloff on Fed hike bets",
       "headline": "Newmont Stocks Fall as Gold Slides Below $3,800 on Fed Hike Bets",
       "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-stocks-fall-5-13-170805714.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-18T18:50:00Z",
-      "ticker": "TECK",
-      "move_pct": -5.56,
-      "price": 52.96,
-      "session": "regular",
-      "trigger": "Big move: copper at 7-month low",
-      "headline": "Copper stocks fall as LME prices plunge to seven-month low",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/copper-stocks-fall-lme-prices-160100723.html",
       "action": "WATCH"
     }
   ]
