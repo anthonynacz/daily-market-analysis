@@ -1,6 +1,61 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-24T16:50:00Z",
+      "ticker": "MSTR",
+      "move_pct": 7.47,
+      "price": 65.97,
+      "session": "regular",
+      "trigger": "News reaction + big move (Bitcoin rally)",
+      "headline": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-lifts-coinbase-strategy-141405246.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-24T16:50:00Z",
+      "ticker": "TPR",
+      "move_pct": 6.02,
+      "price": 130.15,
+      "session": "regular",
+      "trigger": "Big move (>= 4%); no clear news, possibly sector/market flow",
+      "headline": "No clear news found",
+      "url": "https://finance.yahoo.com/quote/TPR/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-24T16:50:00Z",
+      "ticker": "QNT",
+      "move_pct": 4.57,
+      "price": 65.43,
+      "session": "regular",
+      "trigger": "Big move (>= 4%); no clear news today",
+      "headline": "No clear news found",
+      "url": "https://finance.yahoo.com/quote/QNT/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-24T16:50:00Z",
+      "ticker": "LVS",
+      "move_pct": 4.16,
+      "price": 36.68,
+      "session": "regular",
+      "trigger": "Big move (>= 4%); no clear news today",
+      "headline": "No clear news found",
+      "url": "https://finance.yahoo.com/quote/LVS/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-24T16:50:00Z",
+      "ticker": "COIN",
+      "move_pct": 3.93,
+      "price": 102.09,
+      "session": "regular",
+      "trigger": "News reaction (Bitcoin rally)",
+      "headline": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-lifts-coinbase-strategy-141405246.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-24T15:47:00Z",
       "ticker": "ANT",
       "move_pct": 4.19,
@@ -5443,61 +5498,6 @@
       "trigger": "Big move; no clear company news - cybersecurity sector rally",
       "headline": "Okta quote page (Yahoo Finance)",
       "url": "https://finance.yahoo.com/quote/OKTA/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-18T18:50:00Z",
-      "ticker": "UNH",
-      "move_pct": -9.06,
-      "price": 354.38,
-      "session": "regular",
-      "trigger": "Big move: CMS CRUSH anti-fraud proposal hits managed care",
-      "headline": "UnitedHealth and other insurers drag down the Dow after CMS proposes new anti-fraud rule",
-      "url": "https://finance.yahoo.com/healthcare/article/unitedhealth-and-other-insurance-stocks-drag-down-the-dow-after-cms-proposes-new-anti-fraud-rule-173851810.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-18T18:50:00Z",
-      "ticker": "CDE",
-      "move_pct": -6.95,
-      "price": 12.26,
-      "session": "regular",
-      "trigger": "Big move: gold/silver selloff on Fed hike bets",
-      "headline": "Newmont Stocks Fall as Gold Slides Below $3,800 on Fed Hike Bets",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-stocks-fall-5-13-170805714.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-18T18:50:00Z",
-      "ticker": "B",
-      "move_pct": -6.33,
-      "price": 34.31,
-      "session": "regular",
-      "trigger": "Big move: gold selloff on Fed hike bets",
-      "headline": "Newmont Stocks Fall as Gold Slides Below $3,800 on Fed Hike Bets",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-stocks-fall-5-13-170805714.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-18T18:50:00Z",
-      "ticker": "NEM",
-      "move_pct": -6.27,
-      "price": 104.28,
-      "session": "regular",
-      "trigger": "Big move: gold selloff on Fed hike bets",
-      "headline": "Newmont Stocks Fall as Gold Slides Below $3,800 on Fed Hike Bets",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-stocks-fall-5-13-170805714.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-18T18:50:00Z",
-      "ticker": "WPM",
-      "move_pct": -5.73,
-      "price": 119.99,
-      "session": "regular",
-      "trigger": "Big move: gold/silver selloff on Fed hike bets",
-      "headline": "Newmont Stocks Fall as Gold Slides Below $3,800 on Fed Hike Bets",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-stocks-fall-5-13-170805714.html",
       "action": "WATCH"
     }
   ]
