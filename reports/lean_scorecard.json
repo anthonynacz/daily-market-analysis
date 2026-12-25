@@ -218,5 +218,15 @@
   "conf": 1,
   "movePct": 0.01,
   "result": "PUSH"
+ },
+ {
+  "reportDate": "2026-12-23",
+  "eventDate": "2026-12-24",
+  "id": "f9",
+  "ticker": "SPY",
+  "lean": "BULLISH",
+  "conf": 1,
+  "movePct": 0.79,
+  "result": "HIT"
  }
 ]
