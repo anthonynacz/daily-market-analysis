@@ -1,6 +1,17 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-28T14:47:00Z",
+      "ticker": "COIN",
+      "move_pct": -4.35,
+      "price": 97.3,
+      "session": "regular",
+      "trigger": "Big move; first session after Dec 25 deposit-bug theft",
+      "headline": "Coinbase says deposit bug let attacker take corporate cash as trackers estimate $80M loss",
+      "url": "https://stockanalysis.com/news/coinbase-bug-corporate-cash-theft/",
+      "action": "In report: Bearish (AVOID)"
+    },
+    {
       "ts": "2026-12-24T16:50:00Z",
       "ticker": "MSTR",
       "move_pct": 7.47,
@@ -5487,17 +5498,6 @@
       "trigger": "News reaction: Q3 EPS beat, revenue miss",
       "headline": "Temu-owner PDD misses third-quarter revenue estimates",
       "url": "https://www.reuters.com/business/retail-consumer/temu-owner-pdd-misses-third-quarter-revenue-estimates-2026-11-19/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-18T19:47:00Z",
-      "ticker": "OKTA",
-      "move_pct": 10.7,
-      "price": 193.34,
-      "session": "regular",
-      "trigger": "Big move; no clear company news - cybersecurity sector rally",
-      "headline": "Okta quote page (Yahoo Finance)",
-      "url": "https://finance.yahoo.com/quote/OKTA/",
       "action": "WATCH"
     }
   ]
