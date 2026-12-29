@@ -1,6 +1,17 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-29T13:48:00Z",
+      "ticker": "IONQ",
+      "move_pct": 7.45,
+      "price": 31.75,
+      "session": "pre",
+      "trigger": "Big move; reported S&P MidCap 400 inclusion (unverified)",
+      "headline": "Yahoo Finance quote page citing TIKR: IonQ Soars 6% After Hours on S&P MidCap 400 Index Inclusion",
+      "url": "https://finance.yahoo.com/quote/IONQ/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-28T16:47:00Z",
       "ticker": "MSTR",
       "move_pct": -4.6,
@@ -5487,17 +5498,6 @@
       "trigger": "Big move: chip breakthrough headline (unconfirmed date)",
       "headline": "Intel Stock Jumps After Chip Breakthrough. Finally Some Good News.",
       "url": "https://finance.yahoo.com/m/40e8c2bc-e65a-39ef-8826-a75a5bf8ec2b/intel-stock-jumps-after-chip.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-19T14:47:00Z",
-      "ticker": "NVDA",
-      "move_pct": 4.47,
-      "price": 157.72,
-      "session": "regular",
-      "trigger": "Big move: chip sector rally on Anthropic IPO optimism",
-      "headline": "Nvidia, AMD, Micron stocks lead chip sector higher amid Anthropic IPO optimism",
-      "url": "https://finance.yahoo.com/markets/article/copy-nvidia-stock-slips-as-investors-digest-ceo-exit-rest-of-chip-sector-falls-134408467.html",
       "action": "WATCH"
     }
   ]
