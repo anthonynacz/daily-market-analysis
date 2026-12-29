@@ -1,6 +1,50 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-29T16:47:00Z",
+      "ticker": "MRNA",
+      "move_pct": 7.1,
+      "price": 251.5,
+      "session": "regular",
+      "trigger": "Big move; no clear news (momentum after 858% run)",
+      "headline": "Moderna Hits a Wall Before 2027 After an 858% Run",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-hits-wall-2027-033111399.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-29T16:47:00Z",
+      "ticker": "ALAB",
+      "move_pct": -4.63,
+      "price": 199.18,
+      "session": "regular",
+      "trigger": "Big move; no clear news",
+      "headline": "Astera Labs Is Down 58% From Its June High",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-down-58-june-151435482.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-29T16:47:00Z",
+      "ticker": "OKTA",
+      "move_pct": 4.57,
+      "price": 241.54,
+      "session": "regular",
+      "trigger": "Big move; no clear news (cyber sector flow)",
+      "headline": "Okta Stock: CFO Sold $11.8 Million 2 Days Before Cyber Stocks Took Off",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/okta-stock-cfo-sold-11-161232322.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-29T16:47:00Z",
+      "ticker": "RBRK",
+      "move_pct": 4.15,
+      "price": 149.7,
+      "session": "regular",
+      "trigger": "Big move; no clear news (52-week high, sector flow)",
+      "headline": "Rubrik (RBRK) Virtual Vault Launch Keeps Valuation Questions In Play",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-rbrk-virtual-vault-launch-080947410.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-29T14:47:00Z",
       "ticker": "IONQ",
       "move_pct": 13.12,
@@ -5454,50 +5498,6 @@
       "trigger": "Big move: Hunterbrook short report on export-control risk (unconfirmed)",
       "headline": "AMD falls on short-seller report alleging firmware reached blacklisted Chinese server maker",
       "url": "https://stockanalysis.com/stocks/amd/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-19T17:47:00Z",
-      "ticker": "UNH",
-      "move_pct": -5.68,
-      "price": 330.02,
-      "session": "regular",
-      "trigger": "Big move + news: Medicare Advantage audit crackdown",
-      "headline": "UnitedHealth's stock is falling after government signals a Medicare Advantage fraud crackdown",
-      "url": "https://stockanalysis.com/stocks/unh/",
-      "action": "In report: Bearish"
-    },
-    {
-      "ts": "2026-11-19T17:47:00Z",
-      "ticker": "INSM",
-      "move_pct": 18.78,
-      "price": 142.3,
-      "session": "regular",
-      "trigger": "News reaction: Sanofi takeover interest (unconfirmed)",
-      "headline": "Sanofi eyeing takeover of U.S. drugmaker Insmed, Bloomberg reports",
-      "url": "https://www.tipranks.com/news/the-fly/sanofi-eyeing-takeover-of-u-s-drugmaker-insmed-bloomberg-reports-thefly-news",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-19T17:47:00Z",
-      "ticker": "WSM",
-      "move_pct": -13.56,
-      "price": 224.82,
-      "session": "regular",
-      "trigger": "Big move: Q3 earnings reaction (grew from -6.5% pre)",
-      "headline": "Williams-Sonoma reports Q3 non-GAAP EPS $2.19, consensus $2.21",
-      "url": "https://www.tipranks.com/news/the-fly/williams-sonoma-reports-q3-non-gaap-eps-2-19-consensus-2-21-thefly-news",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-19T17:47:00Z",
-      "ticker": "PDD",
-      "move_pct": 12.03,
-      "price": 86.77,
-      "session": "regular",
-      "trigger": "Big move: Q3 earnings reaction (grew from +5.9% pre)",
-      "headline": "Shares in Temu-Owner PDD Holdings Surge After Q3 Profits Beat",
-      "url": "https://www.tipranks.com/news/shares-in-temu-owner-pdd-holdings-pdd-surge-after-q3-profits-beat",
       "action": "WATCH"
     }
   ]
