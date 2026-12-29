@@ -1,6 +1,17 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-29T18:47:00Z",
+      "ticker": "MU",
+      "move_pct": -4.37,
+      "price": 713.66,
+      "session": "regular",
+      "trigger": "Big move; chip/memory weakness, CXMT news",
+      "headline": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
+      "url": "https://finance.yahoo.com/technology/articles/apple-wants-cxmt-chips-pentagon-171344786.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-29T16:47:00Z",
       "ticker": "MRNA",
       "move_pct": 7.1,
@@ -5487,17 +5498,6 @@
       "trigger": "Big move: first trading day vs $83 IPO price",
       "headline": "ANT IPO live: first trading day",
       "url": "https://www.stocktitan.net/articles/anthropic-ipo-live-ant-first-trading-day-2026",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-19T18:47:00Z",
-      "ticker": "AMD",
-      "move_pct": -8.96,
-      "price": 482.64,
-      "session": "regular",
-      "trigger": "Big move: Hunterbrook short report on export-control risk (unconfirmed)",
-      "headline": "AMD falls on short-seller report alleging firmware reached blacklisted Chinese server maker",
-      "url": "https://stockanalysis.com/stocks/amd/",
       "action": "WATCH"
     }
   ]
