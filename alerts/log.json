@@ -1,6 +1,17 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-29T14:47:00Z",
+      "ticker": "IONQ",
+      "move_pct": 13.12,
+      "price": 33.45,
+      "session": "regular",
+      "trigger": "Big move + news reaction: S&P MidCap 400 inclusion (move grew from +7.45%)",
+      "headline": "IonQ Climbs 7% as S&P Adds the Quantum Stock to the MidCap 400",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-climbs-7-p-adds-140949316.html",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-29T13:48:00Z",
       "ticker": "IONQ",
       "move_pct": 7.45,
@@ -5487,17 +5498,6 @@
       "trigger": "Big move: Q3 earnings reaction (grew from +5.9% pre)",
       "headline": "Shares in Temu-Owner PDD Holdings Surge After Q3 Profits Beat",
       "url": "https://www.tipranks.com/news/shares-in-temu-owner-pdd-holdings-pdd-surge-after-q3-profits-beat",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-19T14:47:00Z",
-      "ticker": "INTC",
-      "move_pct": 7.87,
-      "price": 58.97,
-      "session": "regular",
-      "trigger": "Big move: chip breakthrough headline (unconfirmed date)",
-      "headline": "Intel Stock Jumps After Chip Breakthrough. Finally Some Good News.",
-      "url": "https://finance.yahoo.com/m/40e8c2bc-e65a-39ef-8826-a75a5bf8ec2b/intel-stock-jumps-after-chip.html",
       "action": "WATCH"
     }
   ]
