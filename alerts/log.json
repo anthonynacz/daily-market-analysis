@@ -1,6 +1,39 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-31T18:50:00Z",
+      "ticker": "TECK",
+      "move_pct": 4.99,
+      "price": 50.74,
+      "session": "regular",
+      "trigger": "Big move; likely copper-tariff sympathy with FCX",
+      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-31T18:50:00Z",
+      "ticker": "CRWV",
+      "move_pct": -4.71,
+      "price": 51.28,
+      "session": "regular",
+      "trigger": "Big move; no clear news",
+      "headline": "No confirmed headline; possible sector/market flow",
+      "url": "https://finance.yahoo.com/quote/CRWV/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-31T18:50:00Z",
+      "ticker": "CARR",
+      "move_pct": -4.6,
+      "price": 47.13,
+      "session": "regular",
+      "trigger": "Big move; no clear news",
+      "headline": "No confirmed headline; possible sector/market flow",
+      "url": "https://finance.yahoo.com/quote/CARR/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-31T17:48:00Z",
       "ticker": "CCL",
       "move_pct": -5.24,
@@ -5465,39 +5498,6 @@
       "trigger": "Big move: memory/AI-trade selloff",
       "headline": "MU, SNDK, Other Chipmakers Plunge Amid AI Trade Weakness",
       "url": "https://finance.yahoo.com/technology/ai/articles/mu-sndk-other-chipmakers-plunge-161154709.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-20T16:48:00Z",
-      "ticker": "NOK",
-      "move_pct": -7.33,
-      "price": 6.95,
-      "session": "regular",
-      "trigger": "Big move: no clear news, possibly sector flow",
-      "headline": "U.S.-traded Nokia ADRs fall in Friday trading",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/european-equities-traded-us-american-161543220.html",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-20T15:50:00Z",
-      "ticker": "SNDK",
-      "move_pct": -15.55,
-      "price": 79.72,
-      "session": "regular",
-      "trigger": "Big move + news: TrendForce bearish on 2027 NAND prices",
-      "headline": "Sandisk tumbles as TrendForce turns bearish on 2027 NAND prices",
-      "url": "https://finance.yahoo.com/quote/SNDK/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-20T15:50:00Z",
-      "ticker": "NBIS",
-      "move_pct": -10.95,
-      "price": 86.31,
-      "session": "regular",
-      "trigger": "Big move: neocloud/AI financing rout",
-      "headline": "Nebius drops as neocloud rout continues",
-      "url": "https://finance.yahoo.com/quote/NBIS/",
       "action": "WATCH"
     }
   ]
