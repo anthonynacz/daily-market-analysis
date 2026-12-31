@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-31T17:48:00Z",
+      "ticker": "CCL",
+      "move_pct": -5.24,
+      "price": 28.65,
+      "session": "regular",
+      "trigger": "Big move; no confirmed news",
+      "headline": "Caribbean Travel Risks Might Change The Case For Investing In Carnival (CCL)",
+      "url": "https://finance.yahoo.com/quote/CCL/",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-31T17:48:00Z",
+      "ticker": "UAL",
+      "move_pct": -4.94,
+      "price": 104.51,
+      "session": "regular",
+      "trigger": "Big move; no confirmed news",
+      "headline": "No confirmed headline; possible oil/Iran fuel-cost flow",
+      "url": "https://finance.yahoo.com/quote/UAL/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-31T15:48:00Z",
       "ticker": "ANT",
       "move_pct": -5.82,
@@ -5476,28 +5498,6 @@
       "trigger": "Big move: neocloud/AI financing rout",
       "headline": "Nebius drops as neocloud rout continues",
       "url": "https://finance.yahoo.com/quote/NBIS/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-20T15:50:00Z",
-      "ticker": "CRWV",
-      "move_pct": -10.62,
-      "price": 40.14,
-      "session": "regular",
-      "trigger": "Big move: AI selloff, neocloud weakness",
-      "headline": "CoreWeave down as Anthropic debut fails to stop AI selloff",
-      "url": "https://finance.yahoo.com/quote/CRWV/",
-      "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-20T15:50:00Z",
-      "ticker": "AVGO",
-      "move_pct": -8.89,
-      "price": 315.85,
-      "session": "regular",
-      "trigger": "Big move: broad semiconductor/AI selloff",
-      "headline": "Broadcom falls in chip sector selloff",
-      "url": "https://finance.yahoo.com/quote/AVGO/",
       "action": "WATCH"
     }
   ]
