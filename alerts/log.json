@@ -1,6 +1,17 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-31T15:48:00Z",
+      "ticker": "ANT",
+      "move_pct": -5.82,
+      "price": 144.45,
+      "session": "regular",
+      "trigger": "Big move; no clear news",
+      "headline": "No confirmed headline; Jan 5 share unlock flagged in report",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-31T14:50:00Z",
       "ticker": "FCX",
       "move_pct": 13.59,
@@ -5488,17 +5499,6 @@
       "headline": "Broadcom falls in chip sector selloff",
       "url": "https://finance.yahoo.com/quote/AVGO/",
       "action": "WATCH"
-    },
-    {
-      "ts": "2026-11-20T14:50:00Z",
-      "ticker": "NVDA",
-      "move_pct": -4.14,
-      "price": 139.94,
-      "session": "regular",
-      "trigger": "Big move: 6th straight loss, chip sector lower",
-      "headline": "Nvidia stock extends 6-day losing streak, as AMD, Broadcom lead chip sector lower",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-amd-and-broadcom-lead-chip-stocks-lower-133658985.html",
-      "action": "In report: Avoid (event)"
     }
   ]
 }
