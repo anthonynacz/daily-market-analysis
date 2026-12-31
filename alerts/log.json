@@ -1,6 +1,28 @@
 {
   "alerts": [
     {
+      "ts": "2026-12-31T14:50:00Z",
+      "ticker": "FCX",
+      "move_pct": 13.59,
+      "price": 56.83,
+      "session": "regular",
+      "trigger": "Big move; news reaction (15% refined copper tariff)",
+      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "action": "WATCH"
+    },
+    {
+      "ts": "2026-12-31T14:50:00Z",
+      "ticker": "MSTR",
+      "move_pct": 7.77,
+      "price": 67.27,
+      "session": "regular",
+      "trigger": "Big move; no clear news",
+      "headline": "no clear news - possibly bitcoin/sector flow",
+      "url": "",
+      "action": "WATCH"
+    },
+    {
       "ts": "2026-12-30T18:48:00Z",
       "ticker": "IONQ",
       "move_pct": 6.96,
@@ -5477,28 +5499,6 @@
       "headline": "Nvidia stock extends 6-day losing streak, as AMD, Broadcom lead chip sector lower",
       "url": "https://finance.yahoo.com/markets/article/nvidia-amd-and-broadcom-lead-chip-stocks-lower-133658985.html",
       "action": "In report: Avoid (event)"
-    },
-    {
-      "ts": "2026-11-20T14:50:00Z",
-      "ticker": "UNH",
-      "move_pct": 2.88,
-      "price": 339.99,
-      "session": "regular",
-      "trigger": "News reaction: rebound on analyst support (direction flipped)",
-      "headline": "TD Cowen Names UnitedHealth Its 2027 Best Idea",
-      "url": "https://finance.yahoo.com/healthcare/articles/td-cowen-names-unitedhealth-2027-113753026.html",
-      "action": "In report: Bearish"
-    },
-    {
-      "ts": "2026-11-20T14:50:00Z",
-      "ticker": "GLD",
-      "move_pct": -2.39,
-      "price": 327.16,
-      "session": "regular",
-      "trigger": "News reaction: gold slides on Fed-hike bets",
-      "headline": "Gold Just Crashed Below $3,700 and December Could Make It Worse",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-just-crashed-below-3-121224500.html",
-      "action": "In report: Bearish"
     }
   ]
 }
